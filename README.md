@@ -1,7 +1,7 @@
 # mandarin-at-home
 Mandarin flashcards for everyday life at home, in town and on the road.
 
-An offline web app for the iPhone home screen: about 1,500 words in 23 topics, with characters, pinyin, the phone's own Mandarin voice and example sentences. Practise reading, speaking or listening. Progress stays on your phone; nothing personal is in this repository.
+An offline web app for the iPhone home screen: about 1,500 words in 23 topics, with characters, pinyin, the phone's own Mandarin voice and example sentences. Practise reading, speaking or listening. Words marked "Again" collect in one mistakes list across all topics. Progress stays on your phone; nothing personal is in this repository.
 
 **Install:** open the app in Safari, tap Share, then "Add to Home Screen".
 

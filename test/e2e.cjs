@@ -11,5 +11,14 @@ await p.click('#undo');assert(await p.locator('#got').isVisible());await p.click
 await p.click('nav [data-tab=home]');await p.click('[data-mode=s]');await p.click('[data-deck=traffic]');await p.click('#show');
 await p.click('nav [data-tab=words]');await p.fill('#q','fridge');assert.match(await p.textContent('#list li'),/冰箱/);await p.fill('#q','bingxiang');assert.match(await p.textContent('#list li'),/冰箱/);await shot('words');
 await p.click('nav [data-tab=help]');await shot('help');await p.fill('#paste','nonsense');await p.click('#restore');assert.match(await p.textContent('#bk'),/not a backup/);
-await p.waitForFunction(()=>navigator.serviceWorker.controller);await c.setOffline(true);s.close();await p.reload();assert.match(await p.textContent('.sub'),/^10 of/);
+/* mistakes from different topics and modes end up in one list */
+const n=async()=>+(await p.textContent('#mistakes')).match(/\d+/)[0];
+await p.click('nav [data-tab=home]');assert.equal(await n(),1);await p.click('[data-deck=baby]');await p.click('#show');await p.click('#again');
+await p.click('nav [data-tab=home]');assert.equal(await n(),2);await shot('mhome');
+await p.click('nav [data-tab=words]');await p.selectOption('#deck','miss');assert.equal(await p.locator('#list li').count(),2);await shot('mlist');
+await p.click('nav [data-tab=home]');await p.click('#mistakes');await p.click('#show');await p.click('#again');for(let i=0;i<2;i++){await p.click('#show');await p.click('#got')}
+assert.match(await p.textContent('#face'),/1 word is still/);await shot('mdone');await p.click('#undo');await p.click('#got');
+await p.click('#mistakes');await p.click('#show');await p.click('#got');assert.match(await p.textContent('#face'),/list is empty/);
+await p.click('nav [data-tab=home]');assert.equal(await p.locator('#mistakes').count(),0);
+await p.waitForFunction(()=>navigator.serviceWorker.controller);await c.setOffline(true);s.close();await p.reload();assert.match(await p.textContent('.sub'),/^1\d of/);
 assert.deepEqual(err,[]);console.log('all good');await b.close();process.exit(0)})().catch(e=>{console.error(e);process.exit(1)});

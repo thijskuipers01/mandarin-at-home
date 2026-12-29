@@ -48,3 +48,4 @@ ul{list-style:none;margin:8px 0 0;padding:0}li{display:grid;grid-template-column
 nav{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 nav button{min-height:54px;font-size:13px;font-weight:700;color:var(--mute);display:grid;justify-items:center;align-content:center;gap:2px}nav svg{width:24px;height:24px}nav [aria-current=page]{color:var(--draw)}nav [aria-current=page] svg{fill:var(--wash)}
 @media(min-width:560px){.tiles{grid-template-columns:repeat(5,minmax(0,1fr))}}
+main.blue>.plain{border-color:var(--soft)}
