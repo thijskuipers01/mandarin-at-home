@@ -1,0 +1,130 @@
+@food|食物|Food
+水|shuǐ|water||我想喝水。|wǒ xiǎng hē shuǐ|I want to drink water.
+米饭|mǐ fàn|cooked rice|rice + meal|你要米饭吗？|nǐ yào mǐ fàn ma|Do you want rice?
+面条|miàn tiáo|noodles|wheat + strips|我喜欢吃面条。|wǒ xǐ huan chī miàn tiáo|I like eating noodles.
+面包|miàn bāo|bread|wheat + bundle|早上我吃面包。|zǎo shang wǒ chī miàn bāo|I eat bread in the morning.
+鸡蛋|jī dàn|egg|chicken + egg|冰箱里有鸡蛋。|bīng xiāng lǐ yǒu jī dàn|There are eggs in the fridge.
+牛奶|niú nǎi|milk|cow + milk|牛奶在哪里？|niú nǎi zài nǎ lǐ|Where is the milk?
+鸡肉|jī ròu|chicken (meat)|chicken + meat|今天吃鸡肉。|jīn tiān chī jī ròu|We're having chicken today.
+鱼|yú|fish||这条鱼很好吃。|zhè tiáo yú hěn hǎo chī|This fish is delicious.
+豆腐|dòu fu|tofu|bean + curd|我买了豆腐。|wǒ mǎi le dòu fu|I bought tofu.
+蔬菜|shū cài|vegetables|greens + vegetable|多吃蔬菜。|duō chī shū cài|Eat more vegetables.
+水果|shuǐ guǒ|fruit|water + fruit|你喜欢什么水果？|nǐ xǐ huan shén me shuǐ guǒ|What fruit do you like?
+苹果|píng guǒ|apple||我要一个苹果。|wǒ yào yí gè píng guǒ|I'd like an apple.
+香蕉|xiāng jiāo|banana|fragrant + plantain|宝宝爱吃香蕉。|bǎo bao ài chī xiāng jiāo|The baby loves bananas.
+土豆|tǔ dòu|potato|earth + bean|土豆很便宜。|tǔ dòu hěn pián yi|Potatoes are cheap.
+茶|chá|tea||请喝茶。|qǐng hē chá|Please have some tea.
+咖啡|kā fēi|coffee|sounds like “coffee”|我每天喝咖啡。|wǒ měi tiān hē kā fēi|I drink coffee every day.
+@cook|做饭|Cooking
+做饭|zuò fàn|to cook a meal|make + meal|今天谁做饭？|jīn tiān shéi zuò fàn|Who's cooking today?
+洗|xǐ|to wash||先洗菜。|xiān xǐ cài|Wash the vegetables first.
+切|qiē|to cut, to chop||请切一下土豆。|qǐng qiē yí xià tǔ dòu|Please cut the potatoes.
+炒|chǎo|to stir-fry|fire is on the left: 火|我炒鸡蛋。|wǒ chǎo jī dàn|I'm frying eggs.
+煮|zhǔ|to boil|fire is underneath: 灬|我在煮面条。|wǒ zài zhǔ miàn tiáo|I'm boiling noodles.
+蒸|zhēng|to steam|fire is underneath: 灬|鱼蒸十分钟。|yú zhēng shí fēn zhōng|Steam the fish for ten minutes.
+烤|kǎo|to bake, to roast|fire is on the left: 火|我在烤面包。|wǒ zài kǎo miàn bāo|I'm baking bread.
+盐|yán|salt||盐放多了。|yán fàng duō le|There's too much salt in it.
+糖|táng|sugar||不要放糖。|bú yào fàng táng|Don't add sugar.
+油|yóu|oil||放一点油。|fàng yì diǎn yóu|Add a little oil.
+酱油|jiàng yóu|soy sauce|sauce + oil|酱油用完了。|jiàng yóu yòng wán le|The soy sauce has run out.
+大蒜|dà suàn|garlic|big + garlic|我喜欢大蒜。|wǒ xǐ huan dà suàn|I like garlic.
+姜|jiāng|ginger||切一点姜。|qiē yì diǎn jiāng|Cut a little ginger.
+辣|là|spicy||这个菜太辣了。|zhè ge cài tài là le|This dish is too spicy.
+好吃|hǎo chī|delicious|good + eat|真好吃！|zhēn hǎo chī|Really delicious!
+@kitchen|厨房|Kitchen
+厨房|chú fáng|kitchen|kitchen + room|妈妈在厨房。|mā ma zài chú fáng|Mum is in the kitchen.
+冰箱|bīng xiāng|fridge|ice + box|冰箱是空的。|bīng xiāng shì kōng de|The fridge is empty.
+烤箱|kǎo xiāng|oven|roast + box|烤箱很烫。|kǎo xiāng hěn tàng|The oven is very hot.
+微波炉|wēi bō lú|microwave|tiny + wave + stove|用微波炉热一下。|yòng wēi bō lú rè yí xià|Warm it up in the microwave.
+锅|guō|pot, pan||锅里有汤。|guō lǐ yǒu tāng|There's soup in the pot.
+碗|wǎn|bowl||请给我一个碗。|qǐng gěi wǒ yí gè wǎn|Please give me a bowl.
+盘子|pán zi|plate|plate + noun ending|盘子在桌子上。|pán zi zài zhuō zi shàng|The plates are on the table.
+杯子|bēi zi|cup, glass|cup + noun ending|这是我的杯子。|zhè shì wǒ de bēi zi|This is my cup.
+筷子|kuài zi|chopsticks|chopstick + noun ending|你会用筷子吗？|nǐ huì yòng kuài zi ma|Can you use chopsticks?
+勺子|sháo zi|spoon|spoon + noun ending|宝宝的勺子很小。|bǎo bao de sháo zi hěn xiǎo|The baby's spoon is small.
+叉子|chā zi|fork|fork + noun ending|叉子不够。|chā zi bú gòu|There aren't enough forks.
+刀|dāo|knife||小心，刀很快。|xiǎo xīn dāo hěn kuài|Careful, the knife is sharp.
+水壶|shuǐ hú|kettle|water + pot|水壶在哪里？|shuǐ hú zài nǎ lǐ|Where's the kettle?
+洗碗机|xǐ wǎn jī|dishwasher|wash + bowl + machine|洗碗机满了。|xǐ wǎn jī mǎn le|The dishwasher is full.
+垃圾桶|lā jī tǒng|rubbish bin|rubbish + bucket|垃圾桶在门后面。|lā jī tǒng zài mén hòu miàn|The bin is behind the door.
+@baby|宝宝|Baby
+宝宝|bǎo bao|baby|treasure, said twice|宝宝睡着了。|bǎo bao shuì zháo le|The baby has fallen asleep.
+尿布|niào bù|nappy, diaper|pee + cloth|该换尿布了。|gāi huàn niào bù le|Time to change the nappy.
+奶瓶|nǎi píng|baby bottle|milk + bottle|奶瓶洗干净了。|nǎi píng xǐ gān jìng le|The bottle has been washed clean.
+奶粉|nǎi fěn|formula milk|milk + powder|奶粉快没了。|nǎi fěn kuài méi le|We're almost out of formula.
+喂奶|wèi nǎi|to breastfeed or bottle-feed|feed + milk|我在喂奶。|wǒ zài wèi nǎi|I'm feeding the baby.
+奶嘴|nǎi zuǐ|dummy, pacifier|milk + mouth|奶嘴掉了。|nǎi zuǐ diào le|The dummy fell.
+婴儿床|yīng ér chuáng|cot, crib|infant + bed|宝宝在婴儿床里。|bǎo bao zài yīng ér chuáng lǐ|The baby is in the cot.
+婴儿车|yīng ér chē|pram, stroller|infant + vehicle|婴儿车在门口。|yīng ér chē zài mén kǒu|The pram is by the door.
+围嘴|wéi zuǐ|bib|surround + mouth|吃饭要戴围嘴。|chī fàn yào dài wéi zuǐ|Wear a bib to eat.
+玩具|wán jù|toy|play + tool|这是你的玩具。|zhè shì nǐ de wán jù|This is your toy.
+抱|bào|to hold, to hug||妈妈抱抱你。|mā ma bào bao nǐ|Mummy will hold you.
+哭|kū|to cry||宝宝为什么哭？|bǎo bao wèi shén me kū|Why is the baby crying?
+笑|xiào|to smile, to laugh||宝宝笑了！|bǎo bao xiào le|The baby smiled!
+饿|è|hungry||你饿了吗？|nǐ è le ma|Are you hungry?
+困|kùn|sleepy||宝宝困了。|bǎo bao kùn le|The baby is sleepy.
+洗澡|xǐ zǎo|to have a bath|wash + bathe|宝宝，洗澡了！|bǎo bao xǐ zǎo le|Baby, bath time!
+@clothes|衣服|Clothes
+衣服|yī fu|clothes|clothing + garment|我在洗衣服。|wǒ zài xǐ yī fu|I'm washing clothes.
+裤子|kù zi|trousers|trousers + noun ending|这条裤子太长了。|zhè tiáo kù zi tài cháng le|These trousers are too long.
+裙子|qún zi|skirt, dress|skirt + noun ending|你的裙子很漂亮。|nǐ de qún zi hěn piào liang|Your skirt is beautiful.
+衬衫|chèn shān|shirt|lining + top|这件衬衫是新的。|zhè jiàn chèn shān shì xīn de|This shirt is new.
+毛衣|máo yī|sweater|wool + clothing|毛衣很暖和。|máo yī hěn nuǎn huo|The sweater is warm.
+外套|wài tào|coat, jacket|outside + cover|外面冷，穿外套。|wài miàn lěng chuān wài tào|It's cold outside, wear a coat.
+袜子|wà zi|socks|sock + noun ending|我的袜子在哪里？|wǒ de wà zi zài nǎ lǐ|Where are my socks?
+鞋子|xié zi|shoes|shoe + noun ending|请把鞋子脱了。|qǐng bǎ xié zi tuō le|Please take off your shoes.
+帽子|mào zi|hat|hat + noun ending|宝宝戴着帽子。|bǎo bao dài zhe mào zi|The baby is wearing a hat.
+围巾|wéi jīn|scarf|surround + cloth|这是谁的围巾？|zhè shì shéi de wéi jīn|Whose scarf is this?
+睡衣|shuì yī|pyjamas|sleep + clothing|换睡衣吧。|huàn shuì yī ba|Let's change into pyjamas.
+穿|chuān|to wear, to put on||你今天穿什么？|nǐ jīn tiān chuān shén me|What are you wearing today?
+脱|tuō|to take off||把外套脱了。|bǎ wài tào tuō le|Take your coat off.
+衣柜|yī guì|wardrobe|clothing + cabinet|裙子在衣柜里。|qún zi zài yī guì lǐ|The skirt is in the wardrobe.
+洗衣机|xǐ yī jī|washing machine|wash + clothing + machine|洗衣机坏了。|xǐ yī jī huài le|The washing machine is broken.
+@decor|家居|Decor
+家|jiā|home, family|a roof over a pig: 宀 + 豕|我在家。|wǒ zài jiā|I'm at home.
+客厅|kè tīng|living room|guest + hall|客厅很大。|kè tīng hěn dà|The living room is big.
+沙发|shā fā|sofa|sounds like “sofa”|坐沙发上吧。|zuò shā fā shàng ba|Sit on the sofa.
+桌子|zhuō zi|table|table + noun ending|花在桌子上。|huā zài zhuō zi shàng|The flowers are on the table.
+椅子|yǐ zi|chair|chair + noun ending|我们有四把椅子。|wǒ men yǒu sì bǎ yǐ zi|We have four chairs.
+灯|dēng|lamp, light|fire is on the left: 火|请关灯。|qǐng guān dēng|Please turn off the light.
+窗户|chuāng hu|window|window + door|打开窗户。|dǎ kāi chuāng hu|Open the window.
+窗帘|chuāng lián|curtains|window + hanging screen|窗帘是蓝色的。|chuāng lián shì lán sè de|The curtains are blue.
+地毯|dì tǎn|rug, carpet|ground + blanket|地毯很软。|dì tǎn hěn ruǎn|The rug is soft.
+镜子|jìng zi|mirror|mirror + noun ending|镜子在墙上。|jìng zi zài qiáng shàng|The mirror is on the wall.
+画|huà|painting, picture||我喜欢这幅画。|wǒ xǐ huan zhè fú huà|I like this painting.
+花瓶|huā píng|vase|flower + bottle|花瓶里有花。|huā píng lǐ yǒu huā|There are flowers in the vase.
+植物|zhí wù|plant|to plant + thing|我给植物浇水。|wǒ gěi zhí wù jiāo shuǐ|I'm watering the plants.
+蜡烛|là zhú|candle|wax + candle|晚上点蜡烛。|wǎn shang diǎn là zhú|We light candles in the evening.
+床|chuáng|bed||床很舒服。|chuáng hěn shū fu|The bed is comfortable.
+枕头|zhěn tou|pillow|pillow + noun ending|我要两个枕头。|wǒ yào liǎng gè zhěn tou|I want two pillows.
+@bath|浴室|Bathroom
+浴室|yù shì|bathroom|bathe + room|浴室在楼上。|yù shì zài lóu shàng|The bathroom is upstairs.
+厕所|cè suǒ|toilet|toilet + place|厕所在哪里？|cè suǒ zài nǎ lǐ|Where is the toilet?
+毛巾|máo jīn|towel|wool + cloth|毛巾是干的。|máo jīn shì gān de|The towel is dry.
+肥皂|féi zào|soap||用肥皂洗手。|yòng féi zào xǐ shǒu|Wash your hands with soap.
+牙刷|yá shuā|toothbrush|tooth + brush|这是新牙刷。|zhè shì xīn yá shuā|This is a new toothbrush.
+牙膏|yá gāo|toothpaste|tooth + paste|牙膏用完了。|yá gāo yòng wán le|The toothpaste has run out.
+洗发水|xǐ fà shuǐ|shampoo|wash + hair + water|我要买洗发水。|wǒ yào mǎi xǐ fà shuǐ|I need to buy shampoo.
+浴缸|yù gāng|bathtub|bathe + vat|浴缸里有水。|yù gāng lǐ yǒu shuǐ|There's water in the bath.
+淋浴|lín yù|shower|drench + bathe|我喜欢淋浴。|wǒ xǐ huan lín yù|I like taking showers.
+卫生纸|wèi shēng zhǐ|toilet paper|hygiene + paper|没有卫生纸了。|méi yǒu wèi shēng zhǐ le|There's no toilet paper left.
+打扫|dǎ sǎo|to clean, to sweep|do + sweep|今天要打扫房间。|jīn tiān yào dǎ sǎo fáng jiān|We need to clean the room today.
+吸尘器|xī chén qì|vacuum cleaner|suck + dust + device|吸尘器太吵了。|xī chén qì tài chǎo le|The vacuum cleaner is too loud.
+干净|gān jìng|clean|dry + clean|厨房很干净。|chú fáng hěn gān jìng|The kitchen is clean.
+脏|zāng|dirty||衣服脏了。|yī fu zāng le|The clothes are dirty.
+@talk|在家说|Home talk
+早上好|zǎo shang hǎo|good morning|morning + good|宝宝，早上好！|bǎo bao zǎo shang hǎo|Good morning, baby!
+晚安|wǎn ān|good night|evening + peace|晚安，好好睡。|wǎn ān hǎo hǎo shuì|Good night, sleep well.
+我爱你|wǒ ài nǐ|I love you|I + love + you|宝宝，我爱你。|bǎo bao wǒ ài nǐ|Baby, I love you.
+谢谢|xiè xie|thank you||谢谢你做饭。|xiè xie nǐ zuò fàn|Thank you for cooking.
+不客气|bú kè qi|you're welcome|not + polite|不客气，多吃点。|bú kè qi duō chī diǎn|You're welcome, eat some more.
+吃饭了|chī fàn le|food's ready!|eat + meal + now|快来，吃饭了！|kuài lái chī fàn le|Come quickly, food's ready!
+过来|guò lái|come here|cross + come|过来，坐这里。|guò lái zuò zhè lǐ|Come here, sit here.
+等一下|děng yí xià|wait a moment|wait + one + moment|请等一下。|qǐng děng yí xià|Please wait a moment.
+小心|xiǎo xīn|be careful|small + heart|小心，很烫！|xiǎo xīn hěn tàng|Careful, it's hot!
+不要|bú yào|don't; don't want|not + want|不要哭。|bú yào kū|Don't cry.
+没关系|méi guān xi|it's okay, never mind|no + matter|没关系，妈妈在。|méi guān xi mā ma zài|It's okay, Mummy's here.
+这是什么|zhè shì shén me|what is this?|this + is + what|宝宝，这是什么？|bǎo bao zhè shì shén me|Baby, what's this?
+在哪里|zài nǎ lǐ|where is it?|at + where|我的手机在哪里？|wǒ de shǒu jī zài nǎ lǐ|Where is my phone?
+开门|kāi mén|to open the door|open + door|请帮我开门。|qǐng bāng wǒ kāi mén|Please open the door for me.
+回家|huí jiā|to go home|return + home|我们回家吧。|wǒ men huí jiā ba|Let's go home.

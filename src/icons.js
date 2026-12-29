@@ -1,0 +1,26 @@
+// One small drawing per topic. L = line, F = light fill, D = dark fill.
+const F='fill="var(--wash)" stroke="var(--draw)" stroke-width="2.5" stroke-linejoin="round"',L='fill="none" stroke="var(--draw)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"',D='fill="var(--draw)"';
+const ART={
+food:`<path ${L} d="M46 22q-5-6 0-12M60 20q-5-6 0-12M74 22q-5-6 0-12"/><path ${F} d="M36 34q4-11 14-8 10-7 20 0 12-3 14 8z"/><path ${D} d="M26 34H94q-2 24-22 28H48Q28 58 26 34z"/><path ${L} d="M84 30 108 8M90 32 114 14"/>`,
+cook:`<path ${F} d="M22 32H82q-3 24-30 24T22 32z"/><path ${L} d="M82 36 112 24M34 24q8-10 18 0t18-2"/><path ${D} d="M40 68q-6-6 2-13 0 5 4 6 0-4 5-8 0 5 5 7 3-2 3-5 7 8 0 13z"/>`,
+kitchen:`<rect ${F} x="16" y="6" width="32" height="58" rx="3"/><path ${L} d="M16 28H48M41 14v7M41 36v10M54 64H114"/><path ${D} d="M66 34H98l4 30H62z"/><path ${L} d="M68 34q14-22 28 0M99 44l12-8"/><circle ${D} cx="82" cy="21" r="4"/>`,
+baby:`<path ${L} d="M60 2v10M36 12H84M36 12v8M60 12v6M84 12v8"/><circle ${D} cx="36" cy="23" r="4"/><circle ${D} cx="60" cy="21" r="4"/><circle ${D} cx="84" cy="23" r="4"/><path ${F} d="M26 48H94v12H26z"/><path ${L} d="M22 34V68M98 34V68M22 36H98M38 36V60M52 36V60M66 36V60M80 36V60"/>`,
+clothes:`<path ${L} d="M10 10H110M34 10v5M84 10v5"/><path ${F} d="M26 15H42l14 9-6 11-6-3V62H24V32l-6 3-6-11z"/><path ${D} d="M76 15H92l-2 14 14 34H64L78 29z"/>`,
+decor:`<path ${D} d="M88 8H108l6 18H82z"/><path ${L} d="M98 26V64M90 64H106"/><rect ${F} x="12" y="30" width="62" height="22" rx="6"/><path ${D} d="M6 40q8-3 10 6H70q2-9 10-6V60H6z"/><rect ${L} x="28" y="5" width="30" height="18"/><path ${L} d="m31 20 9-9 6 6 4-3 5 6"/>`,
+bath:`<path ${F} d="M14 38H106q-2 24-20 24H34Q16 62 14 38z"/><path ${L} d="M8 38H112M34 62l-4 6M86 62l4 6M96 38V14q0-8-9-8t-9 8"/><circle ${F} cx="36" cy="31" r="8"/><circle ${F} cx="50" cy="28" r="10"/><circle ${F} cx="64" cy="32" r="6"/>`,
+talk:`<path ${F} d="M12 8H64q6 0 6 6V32q0 6-6 6H34L22 48V38H12q-6 0-6-6V14q0-6 6-6z"/><path ${D} d="M58 26H106q6 0 6 6V50q0 6-6 6H98V67L86 56H58q-6 0-6-6V32q0-6 6-6z"/><path ${L} d="M18 18H44M18 27H40"/>`,
+restaurant:`<circle ${F} cx="60" cy="35" r="25"/><circle ${L} cx="60" cy="35" r="16"/><path ${L} d="M18 8v14q0 6 6 6t6-6V8M24 8v54M100 62V8q-10 4-10 26h10"/>`,
+shop:`<path ${F} d="M34 24H86l6 40H28z"/><path ${L} d="M46 32V18q0-12 14-12t14 12v14"/><path ${D} d="M30 50H90l2 14H28z"/>`,
+traffic:`<path ${D} d="M12 38l10-2 10-18q2-4 8-4H72q5 0 8 4l12 18 14 4q4 1 4 6v8H10V44q0-5 2-6z"/><path ${F} d="M38 21H53V35H31zM59 21H72l9 14H59z"/><circle ${F} cx="34" cy="55" r="9"/><circle ${F} cx="86" cy="55" r="9"/>`,
+town:`<path ${F} d="M10 24H40V64H10z"/><path ${D} d="M44 8H78V64H44z"/><path ${F} d="M82 32H110V64H82z"/><path fill="none" stroke="var(--room)" stroke-width="4" stroke-dasharray="5 5" d="M52 18H72M52 30H72M52 42H72"/><path ${L} d="M18 34h4M28 34h4M18 46h4M28 46h4M90 42h4M100 42h4M4 64H116"/>`,
+travel:`<rect ${F} x="30" y="20" width="60" height="42" rx="6"/><path ${L} d="M48 20v-8q0-4 4-4H68q4 0 4 4v8"/><path ${D} d="M40 20h8v42h-8zM72 20h8v42h-8z"/>`,
+family:`<circle ${D} cx="36" cy="18" r="10"/><circle ${F} cx="82" cy="18" r="10"/><path ${D} d="M18 64V46q0-14 18-14t18 14v18z"/><path ${F} d="M64 64V46q0-14 18-14t18 14v18z"/><circle ${F} cx="59" cy="42" r="7"/><path ${F} d="M47 64q0-13 12-13t12 13z"/>`,
+body:`<path ${F} d="M60 62C20 38 30 8 48 10q9 1 12 10 3-9 12-10c18-2 28 28-12 52z"/><path ${L} d="M8 36H42l7-12 10 24 8-16 4 4H112"/>`,
+time:`<circle ${F} cx="60" cy="37" r="26"/><path ${L} d="M60 20V37l12 8M36 12l-8 8M84 12l8 8"/><circle ${D} cx="60" cy="37" r="4"/>`,
+numbers:`<rect ${F} x="24" y="8" width="72" height="54" rx="4"/><path ${L} d="M24 26H96M24 44H96"/><g ${D}><circle cx="38" cy="17" r="6"/><circle cx="52" cy="17" r="6"/><circle cx="84" cy="17" r="6"/><circle cx="38" cy="35" r="6"/><circle cx="70" cy="35" r="6"/><circle cx="84" cy="35" r="6"/><circle cx="38" cy="53" r="6"/><circle cx="52" cy="53" r="6"/><circle cx="66" cy="53" r="6"/></g>`,
+describe:`<path ${F} d="M60 8c28 0 42 14 42 28 0 12-12 12-20 10-8-1-12 5-8 10 3 5-4 8-14 8-26 0-42-12-42-28S34 8 60 8z"/><circle ${D} cx="42" cy="26" r="6"/><circle ${D} cx="62" cy="19" r="6"/><circle ${D} cx="82" cy="27" r="6"/><circle ${D} cx="36" cy="43" r="6"/>`,
+verbs:`<circle ${D} cx="70" cy="12" r="8"/><path ${L} style="stroke-width:7" d="M64 26 52 42l14 8-6 16M52 42l-6 12H30M46 32l16-6 12 10 12-3"/>`,
+feelings:`<circle ${F} cx="60" cy="35" r="28"/><path ${L} d="M46 42q14 14 28 0"/><circle ${D} cx="50" cy="28" r="4"/><circle ${D} cx="70" cy="28" r="4"/>`,
+weather:`<circle ${D} cx="78" cy="24" r="14"/><path ${L} d="M78 3v3M99 24h4M93 9l3-3M93 39l3 3"/><path ${F} d="M34 60q-14 0-14-12t14-12q3-14 18-14t18 14q14 0 14 12T70 60z"/>`,
+tech:`<rect ${D} x="42" y="4" width="36" height="62" rx="6"/><rect ${F} x="47" y="12" width="26" height="42"/><path ${L} d="M88 24q8 11 0 22M97 17q14 18 0 36M32 24q-8 11 0 22M23 17q-14 18 0 36"/>`,
+small:`<rect ${F} x="10" y="20" width="30" height="30" rx="4"/><rect ${D} x="45" y="20" width="30" height="30" rx="4"/><rect ${F} x="80" y="20" width="30" height="30" rx="4"/><path ${L} d="M18 35h14M25 28v14M88 30h14M88 40h14"/><path fill="none" stroke="var(--room)" stroke-width="3" stroke-linecap="round" d="M53 35h14"/>`};

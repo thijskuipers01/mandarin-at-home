@@ -1,0 +1,1 @@
+{"name":"mandarin-at-home","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node test/e2e.cjs"},"devDependencies":{"@fontsource/alegreya-sans":"5.2.8"}}
