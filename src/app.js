@@ -1,4 +1,4 @@
-const $=s=>document.querySelector(s),decks=DATA.decks,all=DATA.words,sents=DATA.sentences;
+const $=s=>document.querySelector(s),decks=DATA.decks,all=DATA.words,sents=DATA.sentences,stories=DATA.stories;
 for(const d of decks)d.w=all.filter(w=>w.d===d.id);
 const byId=Object.fromEntries(decks.map(d=>[d.id,d]));
 const GROUPS=[['Out and about',['restaurant','shop','traffic','town','travel']],['Every day',['family','body','time','numbers','describe','verbs','feelings','weather','tech','small']]];
@@ -15,7 +15,7 @@ const COMMON=new Set('子的了一不是我你他吗呢吧个么有在来去上�
 const kin=w=>{const out=[];for(const c of new Set(w.h)){if(COMMON.has(c)||!/\p{Script=Han}/u.test(c))continue;const x=all.find(o=>o!==w&&o.h.length>1&&o.h.length<4&&o.h.includes(c)&&!o.h.includes(w.h)&&!w.h.includes(o.h)&&!out.some(y=>y[1]===o));if(x)out.push([c,x])}return out.slice(0,2)};
 /* saved on this phone only. P: {mode+word:[box, due day, saved at]} */
 /* M: {word:[times missed, last missed]}, all topics and modes together */
-let P={},M={},S={m:'r',slow:false,auto:true,d:'food'};
+let P={},M={},S={m:'r',slow:false,auto:true,d:'food',pin:true,eng:true};
 try{P=JSON.parse(localStorage.getItem('mandarin-progress'))||{};M=JSON.parse(localStorage.getItem('mandarin-mistakes'))||{};Object.assign(S,JSON.parse(localStorage.getItem('mandarin-settings')))}catch(e){}
 if(!byId[S.d])S.d='food';
 let saveFail=false;
@@ -34,6 +34,15 @@ let noteT;const note=t=>{const n=$('#note');if(n)n.textContent=t};
 let cur=null;
 function say(t){if(!syn)return note('This browser has no Mandarin voice. On iPhone, use Safari.');if(!vz)pick();if(syn.speaking||syn.pending)syn.cancel();
  const u=cur=new SpeechSynthesisUtterance(t);u.lang='zh-CN';if(vz)u.voice=vz;u.rate=S.slow?.55:.85;u.onstart=()=>note('');u.onerror=e=>{if(!/interrupted|canceled/.test(e.error))note('No sound? Turn silent mode off and turn the volume up.')};syn.speak(u)}
+/* story voice: one sentence after the other, the current one marked */
+let storyAt=-1,telling=0;
+const mark=i=>document.querySelectorAll('.line').forEach((b,k)=>b.classList.toggle('on',k===i));
+const tellText=t=>{const b=$('#tell span');if(b)b.textContent=t};
+function hush(){telling++;if(syn&&(syn.speaking||syn.pending))syn.cancel();mark(-1);tellText('Read it to me')}
+function tell(from,one){if(!syn)return note('This browser has no Mandarin voice. On iPhone, use Safari.');hush();if(!vz)pick();const run=telling,L=stories[storyAt].t.flat();if(!one)tellText('Stop');
+ const next=i=>{if(run!==telling)return;if(i>=L.length||one&&i>from)return hush();const u=cur=new SpeechSynthesisUtterance(L[i][0]);u.lang='zh-CN';if(vz)u.voice=vz;u.rate=S.slow?.55:.8;
+  u.onend=()=>setTimeout(next,one?0:350,i+1);u.onerror=e=>{if(run!==telling)return;hush();if(!/interrupted|canceled/.test(e.error))note('No sound? Turn silent mode off and turn the volume up.')};
+  mark(i);if(!one)document.querySelectorAll('.line')[i]?.scrollIntoView({block:'nearest'});syn.speak(u)};next(from)}
 /* practice */
 let tab='home',Q=[],total=0,open=false,hist=null,title='',again=0,slip=new Set;
 const shuf=a=>{for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -58,7 +67,15 @@ const tile=id=>{const d=byId[id],n=d.w.filter(w=>box(w)>0).length;return`<button
 const ROOF='<svg class="roof" viewBox="0 0 400 46" aria-hidden="true"><path d="M0 46C10 40 30 38 52 22 64 12 72 8 84 8H316c12 0 20 4 32 14 22 16 42 18 52 24z" fill="var(--roof)"/><path d="M78 16H322M58 28H342M36 38H364" stroke="var(--wash)" stroke-width="2" fill="none"/><path d="M80 8q-6-8-14-6 4 8 10 10zM320 8q6-8 14-6-4 8-10 10z" fill="var(--roof)"/></svg>';
 const installed=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
 let onMiss=false;
+const SIDX=()=>stories[storyAt];
+const tick=(k,t)=>`<label><input type="checkbox" data-set="${k}" ${S[k]?'checked':''}> ${t}</label>`;
 const V={
+stories(){const s=SIDX();if(!s)return`<h1>Stories for baby</h1><p class="mute">Short stories to read aloud, three for every topic.</p>${[...HOME,...GROUPS[0][1],...GROUPS[1][1]].map(id=>`<h2>${byId[id].en}</h2><ul class="st">${stories.map((x,i)=>x.d===id?`<li><button data-story="${i}"><b class="zh">${x.h}</b><span>${x.e}</span></button></li>`:'').join('')}</ul>`).join('')}`;
+ let n=0;return`<div id="story"><div class="bar"><button data-story="-1">All stories</button><span class="mute">${byId[s.d].en}</span></div>
+ <h1 class="zh" lang="zh-CN">${S.pin?rb(s.h,s.p):s.h}</h1>${S.eng?`<p class="ten">${s.e}</p>`:''}
+ <button class="wide" id="tell">${SP}<span>Read it to me</span></button><div class="foot">${tick('pin','Pinyin')}${tick('eng','English')}${tick('slow','Slow voice')}</div><p id="note" role="status"></p>
+ ${s.t.map(q=>`<div class="para">${q.map(l=>`<button class="line" data-line="${n++}"><span class="zh" lang="zh-CN">${S.pin?rb(l[0],l[1]):l[0]}</span>${S.eng?`<span class="len">${l[2]}</span>`:''}</button>`).join('')}</div>`).join('')}
+ <p class="mute">Tap a sentence to hear it.</p><button class="wide plain" data-story="${(storyAt+1)%stories.length}">Next story</button></div>`},
 home(){const known=all.filter(w=>['r','s','l'].some(m=>P[m+w.h]?.[0]>0)).length,n=all.filter(due).length,x=missed().length;
  return`<h1>Mandarin at home</h1><p class="sub">${known?`${known} of ${all.length} words learned so far`:`${all.length} words. Pick a room to start.`}</p>
  ${installed?'':`<p class="tip"><strong>Put this app on your phone:</strong> in Safari tap Share, then “Add to Home Screen”. Do this before you start, because the installed app keeps its own progress.</p>`}
@@ -90,18 +107,18 @@ function list(){const q=base($('#q').value.trim()),z=q.replace(/\s/g,'');$('#dec
  note(q?W.length?`${W.length} found${W.length>80?', showing the first 80':''}`:'No word matches. Try the English word, or pinyin without tone marks.':onMiss?W.length?'Every word you marked “Again”, most missed first. Get it right in “Practise my mistakes” to take it off.':'No mistakes yet. Words you mark “Again” appear here.':'');
  $('#list').innerHTML=W.slice(0,q?80:999).map(w=>`<li><button class="spk" data-say="${w.h}" aria-label="Hear ${w.e}">${SP}</button><div><b class="zh">${w.h}</b> ${py(w.p)}<br>${w.e}</div><small>${onMiss&&!q?`Missed ${M[w.h][0]}×`:box(w)>0?'Learned':P[key(w)]?'Learning':''}</small></li>`).join('')}
 const rank=(w,q,z)=>{const e=base(w.e).replace(/^to /,'');return w.h===z||e===q||base(w.p).replace(/ /g,'')===z?0:e.split(/[;,(] ?/).some(x=>x.trim()===q)?1:(' '+e).includes(' '+q)?2:3};
-const TABS=[['home','Home','M4 11 12 4l8 7v9H4z'],['practice','Practise','M7 7h13v13H7zM4 16V4h12'],['words','Words','M4 6h16M4 12h16M4 18h10'],['help','Tones','M4 7h6M4 17q4-8 7 0M14 17l6-10']];
+const TABS=[['home','Home','M4 11 12 4l8 7v9H4z'],['practice','Practise','M7 7h13v13H7zM4 16V4h12'],['words','Words','M4 6h16M4 12h16M4 18h10'],['stories','Stories','M12 6q-3-2-8-2v14q5 0 8 2 3-2 8-2V4q-5 0-8 2zV20'],['help','Tones','M4 7h6M4 17q4-8 7 0M14 17l6-10']];
 function draw(){const m=$('main');m.className=tab==='home'||tab==='practice'?'blue':'';m.innerHTML=V[tab]();$('nav').innerHTML=TABS.map(([id,t,p])=>`<button data-tab="${id}" ${tab===id?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg>${t}</button>`).join('');if(tab==='words')list()}
-function go(t){tab=t;draw();$('main').scrollTop=0}
+function go(t){if(telling)hush();tab=t;draw();$('main').scrollTop=0}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
- if(d.say)say(d.say);else if(d.deck)start(d.deck,true);
- else if(d.tab){if(d.tab==='practice'&&!Q.length)start(S.d,true);else go(d.tab)}
+ if(d.say)say(d.say);else if(d.line)tell(+d.line,true);else if(d.story){storyAt=+d.story;go('stories')}else if(b.id==='tell'){b.textContent.trim()==='Stop'?hush():tell(0)}else if(d.deck)start(d.deck,true);
+ else if(d.tab){if(d.tab==='stories')storyAt=-1;if(d.tab==='practice'&&!Q.length)start(S.d,true);else go(d.tab)}
  else if(d.mode){S.m=d.mode;Q=[];total=0;keep();draw()}
  else switch(b.id){case'review':start(null);break;case'mistakes':start('miss');break;case'show':reveal();break;case'got':rate(true);break;case'again':rate(false);break;case'undo':undo();break;case'next':start(again,true);break;
  case'copy':{const t=btoa(unescape(encodeURIComponent(JSON.stringify({P,M}))));(navigator.clipboard?.writeText(t)??Promise.reject()).then(()=>$('#bk').textContent='Copied. Paste it in Notes or a message to yourself.',()=>{$('#paste').value=t;$('#paste').select();$('#bk').textContent='Copy the text in the box above.'});break}
  case'restore':try{const all2=JSON.parse(decodeURIComponent(escape(atob($('#paste').value.trim())))),o=all2.P||all2;let n=0;for(const k in o){const v=o[k];if(/^[rsl]./.test(k)&&Array.isArray(v)&&v.length===3&&v.every(Number.isFinite)&&(!P[k]||v[2]>P[k][2])){P[k]=v.slice();n++}}for(const w of all){const v=all2.M?.[w.h];if(Array.isArray(v)&&v.length===2&&v.every(Number.isFinite)&&(!M[w.h]||v[1]>M[w.h][1]))M[w.h]=v.slice()}saveAll();$('#bk').textContent=`Restored ${n} cards.`}catch(x){$('#bk').textContent='That is not a backup from this app. Paste the whole text.'}}});
 document.addEventListener('input',e=>{if(e.target.id==='q')list()});
-document.addEventListener('change',e=>{const k=e.target.dataset?.set;if(k){S[k]=e.target.checked;keep()}else if(e.target.id==='deck'){onMiss=e.target.value==='miss';if(!onMiss){S.d=e.target.value;keep()}list()}});
+document.addEventListener('change',e=>{const k=e.target.dataset?.set;if(k){S[k]=e.target.checked;keep();if(k==='pin'||k==='eng'){hush();const y=$('main').scrollTop;draw();$('main').scrollTop=y}}else if(e.target.id==='deck'){onMiss=e.target.value==='miss';if(!onMiss){S.d=e.target.value;keep()}list()}});
 document.addEventListener('keydown',e=>{if(tab!=='practice'||!Q.length||e.target.matches('input,button'))return;if(e.key===' '){e.preventDefault();open?rate(true):reveal()}else if(open&&e.key==='1')rate(false);else if(open&&e.key==='2')rate(true)});
 let shown=day();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&day()!==shown){shown=day();if(tab==='home')draw()}});
 draw();

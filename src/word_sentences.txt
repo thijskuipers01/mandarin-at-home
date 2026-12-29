@@ -1,0 +1,979 @@
+粥|早上喝粥很舒服。|Rice porridge is lovely in the morning.
+馒头|馒头是热的。|The steamed buns are hot.
+馄饨|我喜欢喝馄饨汤。|I like wonton soup.
+米|家里没有米了。|We've run out of rice at home.
+面粉|做面包要用面粉。|You need flour to make bread.
+羊肉|冬天吃羊肉很暖和。|Eating lamb in winter warms you up.
+鸭肉|今天晚上吃鸭肉。|We're having duck tonight.
+火腿|我的三明治里有火腿。|There's ham in my sandwich.
+香肠|孩子们爱吃香肠。|The children love sausages.
+培根|早饭有鸡蛋和培根。|There are eggs and bacon for breakfast.
+虾|这些虾很新鲜。|These prawns are fresh.
+螃蟹|秋天的螃蟹最好吃。|Crab tastes best in autumn.
+海鲜|他不能吃海鲜。|He can't eat seafood.
+三文鱼|我在烤三文鱼。|I'm baking salmon.
+黄瓜|黄瓜洗一下就可以吃。|Just rinse the cucumber and it's ready to eat.
+白菜|白菜汤很清淡。|Chinese cabbage soup is light.
+菠菜|宝宝今天吃了菠菜。|The baby ate spinach today.
+西兰花|西兰花蒸五分钟。|Steam the broccoli for five minutes.
+葱|最后放一点葱。|Add a little spring onion at the end.
+青椒|青椒不辣。|Green peppers aren't spicy.
+蘑菇|我想做蘑菇汤。|I want to make mushroom soup.
+茄子|茄子是紫色的。|Aubergines are purple.
+玉米|玉米很甜。|The corn is sweet.
+豆子|豆子要煮很久。|Beans take a long time to cook.
+南瓜|宝宝喜欢吃南瓜。|The baby likes pumpkin.
+红薯|烤红薯很香。|Baked sweet potatoes smell wonderful.
+生菜|汉堡里有生菜。|There's lettuce in the hamburger.
+芹菜|我不喜欢芹菜。|I don't like celery.
+橙子|我每天吃一个橙子。|I eat an orange every day.
+葡萄|葡萄要切成小块。|The grapes need to be cut into small pieces.
+梨|这个梨很甜。|This pear is sweet.
+桃子|桃子很软。|The peach is soft.
+芒果|芒果是黄色的。|Mangoes are yellow.
+菠萝|菠萝有点酸。|The pineapple is a bit sour.
+柠檬|水里放一片柠檬。|Put a slice of lemon in the water.
+樱桃|樱桃很贵。|Cherries are expensive.
+蓝莓|酸奶里有蓝莓。|There are blueberries in the yoghurt.
+猕猴桃|猕猴桃是绿色的。|Kiwi fruit is green.
+奶酪|荷兰的奶酪很有名。|Dutch cheese is famous.
+蜂蜜|小宝宝不能吃蜂蜜。|Little babies can't have honey.
+巧克力|这块巧克力给你。|This piece of chocolate is for you.
+饼干|盒子里有饼干。|There are biscuits in the box.
+糖果|别给宝宝糖果。|Don't give the baby sweets.
+薯片|薯片吃完了。|The crisps are finished.
+薯条|我要一份薯条。|I'd like a portion of chips.
+坚果|她对坚果过敏。|She's allergic to nuts.
+核桃|我在蛋糕里放了核桃。|I put walnuts in the cake.
+葡萄酒|晚饭我们喝葡萄酒。|We're drinking wine with dinner.
+绿茶|绿茶有点苦。|Green tea is a little bitter.
+红茶|你喝红茶还是咖啡？|Would you like black tea or coffee?
+披萨|今天晚上吃披萨吧！|Let's have pizza tonight!
+汉堡|这个汉堡太大了。|This hamburger is too big.
+麦片|我早上吃麦片。|I eat oatmeal in the morning.
+煎|我在煎鸡蛋。|I'm frying an egg.
+炸|炸鸡很好吃，但是很油腻。|Fried chicken is tasty but greasy.
+炖|牛肉要炖两个小时。|The beef needs to stew for two hours.
+拌|把菜拌一下。|Give the vegetables a toss.
+搅拌|慢慢搅拌。|Stir slowly.
+削皮|土豆要先削皮。|Peel the potatoes first.
+烧水|我在烧水，你喝茶吗？|I'm boiling water, would you like tea?
+解冻|肉还没解冻。|The meat hasn't defrosted yet.
+加热|把汤加热一下。|Heat up the soup.
+冷却|等蛋糕冷却。|Wait for the cake to cool down.
+腌|鸡肉腌三十分钟。|Marinate the chicken for thirty minutes.
+揉|揉面要十分钟。|Kneading the dough takes ten minutes.
+撒|撒一点盐。|Sprinkle a little salt.
+开火|先放油，再开火。|Put in the oil first, then turn on the heat.
+大火|用大火炒两分钟。|Stir-fry on high heat for two minutes.
+酸|这个橙子太酸了。|This orange is too sour.
+苦|药很苦。|The medicine is bitter.
+香|好香啊！你在做什么？|It smells great! What are you making?
+油腻|我不想吃油腻的菜。|I don't want to eat greasy food.
+新鲜|这条鱼很新鲜。|This fish is fresh.
+生|生肉要放在下面。|Raw meat should go at the bottom.
+焦|面包焦了！|The bread is burnt!
+脆|这个饼干很脆。|This biscuit is crispy.
+嫩|鸡肉很嫩。|The chicken is tender.
+软|宝宝吃软的东西。|The baby eats soft things.
+硬|这个面包太硬了。|This bread is too hard.
+胡椒|汤里放点胡椒。|Put some pepper in the soup.
+调料|调料在架子上。|The seasonings are on the shelf.
+香油|放几滴香油。|Add a few drops of sesame oil.
+橄榄油|我用橄榄油做菜。|I cook with olive oil.
+料酒|做鱼要放料酒。|Use cooking wine when you make fish.
+淀粉|加一勺淀粉。|Add a spoonful of starch.
+芝麻|面包上面有芝麻。|There are sesame seeds on the bread.
+香菜|不要放香菜，谢谢。|No coriander, thank you.
+番茄酱|薯条要番茄酱吗？|Do you want ketchup with the chips?
+辣椒酱|这个辣椒酱非常辣。|This chilli sauce is extremely hot.
+味精|请不要放味精。|Please don't add MSG.
+菜谱|我在看菜谱。|I'm reading a recipe.
+材料|材料都准备好了。|The ingredients are all ready.
+温度|烤箱的温度太高了。|The oven temperature is too high.
+好闻|这个汤真好闻。|This soup smells really nice.
+难吃|这个菜很难吃。|This dish tastes bad.
+炉子|炉子很烫，别碰。|The stove is hot, don't touch it.
+煤气灶|记得关煤气灶。|Remember to turn off the gas stove.
+平底锅|用平底锅煎鱼。|Fry the fish in a frying pan.
+蒸锅|包子在蒸锅里。|The buns are in the steamer.
+炒锅|炒锅要先热一下。|Heat the wok first.
+锅盖|锅盖在哪里？|Where's the pot lid?
+铲子|把铲子给我。|Pass me the spatula.
+开瓶器|你看到开瓶器了吗？|Have you seen the bottle opener?
+水槽|碗在水槽里。|The bowls are in the sink.
+抽油烟机|炒菜的时候要开抽油烟机。|Turn on the extractor hood when you stir-fry.
+冰柜|冰柜里有冰淇淋。|There's ice cream in the freezer.
+烤面包机|烤面包机坏了。|The toaster is broken.
+咖啡机|我们买了新的咖啡机。|We bought a new coffee machine.
+榨汁机|我用榨汁机做橙汁。|I make orange juice with the juicer.
+搅拌机|搅拌机的声音很大。|The blender is loud.
+盒子|盒子里有什么？|What's in the box?
+罐头|这个罐头怎么打开？|How do you open this tin?
+保鲜膜|用保鲜膜盖上。|Cover it with cling film.
+保鲜盒|剩菜放在保鲜盒里。|Put the leftovers in a food container.
+塑料袋|我不要塑料袋。|I don't want a plastic bag.
+餐巾|餐巾在桌子上。|The napkins are on the table.
+围裙|做饭的时候我戴围裙。|I wear an apron when I cook.
+洗洁精|洗洁精快用完了。|The washing-up liquid is nearly finished.
+海绵|这块海绵该换了。|This sponge needs replacing.
+架子|杯子在架子上。|The cups are on the shelf.
+茶壶|茶壶里还有茶。|There's still tea in the teapot.
+茶杯|小心，茶杯很烫。|Careful, the teacup is hot.
+玻璃杯|玻璃杯掉在地上了。|The glass fell on the floor.
+碟子|把酱油倒在碟子里。|Pour the soy sauce into the small dish.
+吸管|孩子要一根吸管。|The child wants a straw.
+托盘|用托盘拿杯子。|Carry the cups on a tray.
+餐具|餐具在第一个抽屉里。|The cutlery is in the first drawer.
+打火机|打火机不要给孩子玩。|Don't let children play with the lighter.
+量杯|用量杯量水。|Measure the water with a measuring cup.
+插座|插座在墙上。|The socket is on the wall.
+插头|请拔掉插头。|Please pull out the plug.
+垃圾袋|垃圾袋满了。|The bin bag is full.
+修|谁会修冰箱？|Who can repair the fridge?
+新生儿|新生儿每天睡很久。|Newborns sleep a lot every day.
+双胞胎|她有一对双胞胎。|She has twins.
+母乳|宝宝还在喝母乳。|The baby still has breast milk.
+辅食|宝宝开始吃辅食了。|The baby has started on solid food.
+爽身粉|爽身粉在架子上。|The baby powder is on the shelf.
+护臀膏|换尿布的时候用护臀膏。|Use nappy cream when you change the nappy.
+体温计|体温计在药箱里。|The thermometer is in the medicine box.
+打嗝|宝宝在打嗝。|The baby has hiccups.
+吐奶|宝宝又吐奶了。|The baby has spat up milk again.
+哄|爸爸在哄宝宝睡觉。|Dad is soothing the baby to sleep.
+摇|轻轻地摇摇篮。|Rock the cradle gently.
+站|宝宝想站起来。|The baby wants to stand up.
+翻身|宝宝会翻身了。|The baby can roll over now.
+午睡|宝宝下午一点午睡。|The baby naps at one in the afternoon.
+做梦|宝宝在做梦。|The baby is dreaming.
+唱歌|妈妈给宝宝唱歌。|Mum sings to the baby.
+故事书|这本故事书很有意思。|This storybook is fun.
+娃娃|娃娃在床上。|The doll is on the bed.
+玩具熊|姐姐抱着玩具熊睡觉。|Big sister sleeps hugging the teddy bear.
+拼图|我们一起玩拼图。|We do a jigsaw puzzle together.
+气球|红色的气球飞走了。|The red balloon flew away.
+高脚椅|宝宝坐在高脚椅上。|The baby is sitting in the high chair.
+背带|我用背带抱宝宝。|I carry the baby in a baby carrier.
+安全座椅|宝宝坐在安全座椅里。|The baby is sitting in the car seat.
+便盆|孩子会用便盆了。|The child can use the potty now.
+尿|尿布上有尿。|There's pee on the nappy.
+拉屎|宝宝拉屎了。|The baby has pooed.
+喂|我来喂宝宝。|I'll feed the baby.
+可爱|宝宝真可爱！|The baby is so cute!
+调皮|他是一个调皮的孩子。|He's a naughty child.
+学说话|宝宝在学说话。|The baby is learning to talk.
+亲|妈妈亲亲宝宝。|Mum kisses the baby.
+拍手|宝宝，拍手！|Baby, clap your hands!
+躲猫猫|我们来玩躲猫猫！|Let's play peekaboo!
+保姆|保姆八点来。|The nanny comes at eight.
+幼儿园|姐姐在幼儿园。|Big sister is at nursery school.
+小手|宝宝的小手很暖和。|The baby's little hands are warm.
+小脚|小脚在哪里？|Where are the little feet?
+疫苗|宝宝明天打疫苗。|The baby is getting a vaccine tomorrow.
+T恤|他穿着白色的T恤。|He's wearing a white T-shirt.
+短裤|夏天我穿短裤。|I wear shorts in summer.
+连衣裙|这条连衣裙多少钱？|How much is this dress?
+夹克|你的夹克很好看。|Your jacket looks good.
+羽绒服|冬天要穿羽绒服。|You need a down jacket in winter.
+雨衣|骑车的时候我穿雨衣。|I wear a raincoat when I cycle.
+西装|他上班穿西装。|He wears a suit to work.
+领带|这条领带是蓝色的。|This tie is blue.
+内衣|内衣在第二个抽屉里。|The underwear is in the second drawer.
+内裤|我要买新内裤。|I need to buy new underpants.
+胸罩|这个胸罩很舒服。|This bra is comfortable.
+背心|天气热，穿背心吧。|It's hot, wear a vest.
+卫衣|我喜欢这件卫衣。|I like this sweatshirt.
+运动服|运动服洗好了。|The sportswear has been washed.
+泳衣|别忘记带泳衣。|Don't forget to bring your swimsuit.
+连体衣|宝宝的连体衣太小了。|The baby's romper is too small.
+运动鞋|我穿运动鞋跑步。|I run in trainers.
+靴子|下雪了，穿靴子吧。|It's snowing, wear your boots.
+凉鞋|凉鞋在门口。|The sandals are by the door.
+高跟鞋|高跟鞋不舒服。|High heels are uncomfortable.
+鞋带|你的鞋带松了。|Your shoelace is loose.
+腰带|这条腰带太长了。|This belt is too long.
+背包|水在背包里。|The water is in the backpack.
+太阳镜|太阳很大，戴太阳镜吧。|The sun is strong, wear your sunglasses.
+手表|我的手表停了。|My watch has stopped.
+戒指|这个戒指真漂亮。|This ring is really beautiful.
+项链|项链是妈妈送的。|The necklace was a gift from Mum.
+耳环|她戴着小耳环。|She's wearing small earrings.
+扣子|扣子掉了一个。|One button has come off.
+袖子|袖子太长了。|The sleeves are too long.
+领子|领子脏了。|The collar is dirty.
+衣架|衣架不够了。|There aren't enough hangers.
+熨斗|小心，熨斗很烫。|Careful, the iron is hot.
+熨衣服|我不喜欢熨衣服。|I don't like ironing.
+洗衣粉|洗衣粉用完了。|The washing powder has run out.
+烘干机|毛衣不能放烘干机。|Sweaters can't go in the dryer.
+晾衣服|今天有太阳，可以晾衣服。|It's sunny today, we can hang out the washing.
+布|这块布很软。|This cloth is soft.
+棉|宝宝的衣服是棉的。|The baby's clothes are cotton.
+羊毛|这条围巾是羊毛的。|This scarf is wool.
+皮|这双鞋是皮的。|These shoes are leather.
+丝绸|丝绸衣服很滑。|Silk clothes are smooth.
+尺寸|尺寸不对。|The size is wrong.
+大号|有大号的吗？|Do you have a large?
+小号|我穿小号。|I wear a small.
+合适|这件衣服很合适。|This fits very well.
+松|裤子有点松。|The trousers are a bit loose.
+时髦|你今天很时髦！|You look fashionable today!
+脏衣服|脏衣服放在这里。|Put the dirty laundry here.
+缝|奶奶在缝扣子。|Grandma is sewing on a button.
+书房|爸爸在书房工作。|Dad is working in the study.
+餐厅|我们在餐厅吃饭。|We eat in the dining room.
+阳台|阳台上有很多花。|There are lots of flowers on the balcony.
+车库|自行车在车库里。|The bicycle is in the garage.
+阁楼|旧东西在阁楼上。|The old things are in the attic.
+地下室|地下室有点冷。|The basement is a bit cold.
+楼梯|小心楼梯！|Mind the stairs!
+电梯|电梯坏了，走楼梯吧。|The lift is broken, let's take the stairs.
+门|门开着。|The door is open.
+锁|别忘记锁门。|Don't forget to lock the door.
+天花板|天花板是白色的。|The ceiling is white.
+屋顶|猫在屋顶上。|The cat is on the roof.
+家具|我们需要新家具。|We need new furniture.
+茶几|遥控器在茶几上。|The remote is on the coffee table.
+书桌|我的书桌很乱。|My desk is messy.
+柜子|盘子在柜子里。|The plates are in the cabinet.
+餐桌|餐桌上有花。|There are flowers on the dining table.
+凳子|请坐在凳子上。|Please sit on the stool.
+床垫|这个床垫太硬了。|This mattress is too hard.
+被子|我的被子很暖和。|My duvet is warm.
+毯子|给我一条毯子。|Give me a blanket.
+枕套|枕套是棉的。|The pillowcase is cotton.
+靠垫|沙发上有三个靠垫。|There are three cushions on the sofa.
+台灯|台灯在床旁边。|The table lamp is next to the bed.
+开关|灯的开关在哪里？|Where is the light switch?
+相框|我买了一个新相框。|I bought a new photo frame.
+海报|墙上有一张海报。|There's a poster on the wall.
+墙纸|宝宝房间的墙纸很可爱。|The wallpaper in the baby's room is cute.
+油漆|油漆还没干。|The paint isn't dry yet.
+钟|墙上的钟慢了。|The clock on the wall is slow.
+闹钟|闹钟七点响。|The alarm clock goes off at seven.
+电视|电视太吵了。|The television is too loud.
+暖气|家里冷，开暖气吧。|It's cold in the house, turn on the heating.
+风扇|晚上我开风扇睡觉。|At night I sleep with the fan on.
+壁炉|我们坐在壁炉旁边。|We sit by the fireplace.
+花盆|花盆在窗户下面。|The flower pot is under the window.
+百叶窗|请关上百叶窗。|Please close the blinds.
+装饰|我们装饰圣诞树。|We decorate the Christmas tree.
+装修|邻居在装修，很吵。|The neighbours are renovating, it's noisy.
+关|关窗户吧，外面冷。|Close the window, it's cold outside.
+摆|把椅子摆好。|Put the chairs in place.
+整理|我在整理房间。|I'm tidying the room.
+锤子|锤子在工具箱里。|The hammer is in the toolbox.
+钉子|墙上有一个钉子。|There's a nail in the wall.
+螺丝刀|我需要一把螺丝刀。|I need a screwdriver.
+梯子|小心，别从梯子上掉下来。|Careful, don't fall off the ladder.
+胶带|用胶带贴一下。|Stick it with some tape.
+工具|工具都在车库里。|The tools are all in the garage.
+宽敞|客厅很宽敞。|The living room is spacious.
+好看|这个颜色很好看。|This colour looks nice.
+房租|这里的房租很贵。|The rent here is expensive.
+洗手池|洗手池堵了。|The washbasin is blocked.
+洗脸|早上我先洗脸。|In the morning I wash my face first.
+洗头|我今天晚上洗头。|I'm washing my hair tonight.
+沐浴露|这个沐浴露很香。|This shower gel smells nice.
+护发素|洗头以后用护发素。|Use conditioner after washing your hair.
+洗手液|洗手液在洗手池旁边。|The hand soap is next to the washbasin.
+洗面奶|我用洗面奶洗脸。|I wash my face with face wash.
+面霜|冬天要用面霜。|You need face cream in winter.
+防晒霜|出门以前涂防晒霜。|Put on sunscreen before you go out.
+化妆|她在化妆。|She's putting on make-up.
+口红|这个口红的颜色很漂亮。|This lipstick is a beautiful colour.
+香水|你的香水很好闻。|Your perfume smells nice.
+牙线|每天晚上用牙线。|Use dental floss every evening.
+漱口水|漱口水不能喝。|You can't drink mouthwash.
+梳子|我找不到梳子。|I can't find the comb.
+剃须刀|他的剃须刀没电了。|His razor is out of battery.
+刮胡子|爸爸在刮胡子。|Dad is shaving.
+指甲刀|宝宝的指甲刀很小。|The baby's nail clippers are small.
+棉签|棉签在盒子里。|The cotton buds are in the box.
+浴巾|请给我一条浴巾。|Please give me a bath towel.
+浴帘|浴帘湿了。|The shower curtain is wet.
+浴袍|我的浴袍在门后面。|My bathrobe is behind the door.
+冷水|他喜欢洗冷水澡。|He likes taking cold showers.
+泡沫|宝宝喜欢玩泡沫。|The baby loves playing with bubbles.
+扫把|扫把在厨房里。|The broom is in the kitchen.
+簸箕|把簸箕拿来。|Bring the dustpan.
+拖把|拖把是湿的。|The mop is wet.
+桶|桶里有水。|There's water in the bucket.
+刷子|用刷子刷地板。|Scrub the floor with a brush.
+清洁剂|清洁剂要放在高的地方。|Keep cleaning products somewhere high up.
+洗衣液|宝宝的洗衣液没有香味。|The baby's laundry liquid is unscented.
+消毒|奶瓶要消毒。|Baby bottles need to be sterilised.
+灰尘|书架上有很多灰尘。|There's a lot of dust on the bookshelf.
+擦窗户|周末我擦窗户。|I clean the windows at the weekend.
+湿|地板还很湿。|The floor is still wet.
+臭|垃圾桶很臭。|The bin smells bad.
+光脚|孩子们喜欢光脚跑。|The children like running barefoot.
+体重秤|体重秤在洗手池下面。|The scales are under the washbasin.
+泡澡|累了就泡澡。|When you're tired, have a soak in the bath.
+你好|你好，请问你是谁？|Hello, may I ask who you are?
+再见|再见，路上小心！|Goodbye, take care on the way!
+好的|好的，没问题。|Okay, no problem.
+是的|是的，我是荷兰人。|Yes, I'm Dutch.
+不是|这不是我的包。|This isn't my bag.
+我知道|我知道他住在哪里。|I know where he lives.
+我不知道|对不起，我不知道。|Sorry, I don't know.
+我听不懂|你说得太快，我听不懂。|You speak too fast, I don't understand.
+慢一点|请说慢一点。|Please speak a bit slower.
+快一点|快一点，我们迟到了！|Hurry up, we're late!
+晚上好|大家晚上好！|Good evening, everyone!
+你好吗|好久不见，你好吗？|Long time no see, how are you?
+我很好|我很好，谢谢。|I'm fine, thank you.
+你呢|我要咖啡，你呢？|I'll have coffee, and you?
+怎么了|宝宝怎么了？|What's wrong with the baby?
+没问题|没问题，我来帮你。|No problem, I'll help you.
+当然|当然可以！|Of course you can!
+真的吗|真的吗？太好了！|Really? Great!
+太好了|太好了，明天不下雨！|Great, it won't rain tomorrow!
+加油|加油，你可以的！|Come on, you can do it!
+起床了|宝宝，起床了！|Baby, time to get up!
+我饿了|我饿了，有什么吃的？|I'm hungry, what is there to eat?
+我渴了|我渴了，想喝水。|I'm thirsty, I'd like some water.
+我累了|我累了，想|睡觉。|I'm tired, I want to sleep.
+我回来了|宝宝，我回来了！|Baby, I'm home!
+你去哪儿|这么晚，你去哪儿？|Where are you going so late?
+你在做什么|宝宝，你在做什么？|Baby, what are you doing?
+帮帮我|这个太重了，帮帮我！|This is too heavy, help me!
+看这里|宝宝，看这里！|Baby, look here!
+听我说|别哭，听我说。|Don't cry, listen to me.
+别动|别动，我给你拍照。|Don't move, I'm taking your photo.
+别担心|别担心，没事的。|Don't worry, it's all right.
+坐下|请坐下，喝杯茶。|Please sit down and have some tea.
+站起来|慢慢站起来。|Stand up slowly.
+开灯|太暗了，开灯吧。|It's too dark, turn on the light.
+进来|请进来，外面冷。|Please come in, it's cold outside.
+出去|我们出去玩吧！|Let's go out and play!
+我来了|等一下，我来了！|Wait a moment, I'm coming!
+走吧|准备好了吗？走吧！|Are you ready? Let's go!
+我想你|我想你，早点回来。|I miss you, come home soon.
+抱一下|过来，抱一下！|Come here, give me a hug!
+亲一下|晚安，亲一下。|Good night, give me a kiss.
+你真棒|你会走路了，你真棒！|You can walk now, you're great!
+生日快乐|妈妈，生日快乐！|Happy birthday, Mum!
+新年快乐|祝大家新年快乐！|Happy new year, everyone!
+周末愉快|明天休息，周末愉快！|We're off tomorrow, have a nice weekend!
+祝你好运|明天有考试？祝你好运！|You have an exam tomorrow? Good luck!
+怎么说|这个用中文怎么说？|How do you say this in Chinese?
+我叫|你好，我叫安娜。|Hello, my name is Anna.
+认识你很高兴|你好，认识你很高兴。|Hello, nice to meet you.
+保重|天气冷，多保重。|It's cold, take good care of yourself.
+明天见|我走了，明天见！|I'm off, see you tomorrow!
+餐馆|这家餐馆很有名。|This restaurant is famous.
+饭店|我们在饭店门口见。|Let's meet at the entrance of the restaurant.
+咖啡馆|我在咖啡馆等你。|I'll wait for you in the café.
+酒吧|晚上酒吧很吵。|The bar is noisy at night.
+快餐|孩子们喜欢吃快餐。|The children like fast food.
+小吃|这条街上有很多小吃。|There's a lot of street food on this street.
+厨师|厨师在做面条。|The chef is making noodles.
+客人|今天客人很多。|There are many guests today.
+预订|我预订了六点的位子。|I reserved a table for six o'clock.
+排队|我们要排队吗？|Do we have to queue?
+点菜|我们可以点菜了。|We're ready to order.
+特色菜|这里的特色菜是什么？|What's the speciality here?
+凉菜|先来两个凉菜。|Two cold dishes to start, please.
+热菜|热菜马上来。|The hot dishes are coming right away.
+主食|主食要米饭还是面条？|Would you like rice or noodles with that?
+饮料|你们要什么饮料？|What would you like to drink?
+开水|请给我一杯开水。|A cup of boiled water, please.
+冰水|有没有冰水？|Do you have iced water?
+冰块|请不要放冰块。|No ice cubes, please.
+可乐|他要一瓶可乐。|He wants a bottle of cola.
+白酒|白酒太厉害了，我不喝。|Chinese liquor is too strong, I won't have any.
+北京烤鸭|我想尝尝北京烤鸭。|I'd like to try Peking duck.
+烧烤|周末我们在花园里烧烤。|At the weekend we barbecue in the garden.
+点心|喝茶的时候吃点心。|We eat pastries with our tea.
+春卷|春卷很脆。|The spring rolls are crispy.
+牛排|牛排要几分熟？|How would you like your steak cooked?
+沙拉|我要一个沙拉。|I'd like a salad.
+素食|你们有素食吗？|Do you have vegetarian food?
+我吃素|我吃素，不要放肉。|I'm vegetarian, no meat please.
+不辣|有没有不辣的菜？|Do you have dishes that aren't spicy?
+微辣|我要微辣的。|I'd like it mildly spicy.
+少盐|少盐，谢谢。|Less salt, thank you.
+忌口|你有什么忌口吗？|Is there anything you don't eat?
+结账|你好，我想结账。|Hello, I'd like to pay the bill.
+账单|这是你们的账单。|This is your bill.
+发票|我需要发票。|I need a receipt.
+小费|在中国不用给小费。|You don't need to tip in China.
+干杯|来，大家干杯！|Come on, cheers everyone!
+付钱|谁付钱？|Who's paying?
+现金|我没有现金。|I don't have any cash.
+扫码|扫码就可以点菜。|Just scan the code to order.
+有位子吗|你好，有位子吗？|Hello, do you have a table?
+我要这个|我要这个，不要那个。|I'll have this one, not that one.
+再来一个|很好吃，再来一个！|Delicious, one more please!
+慢慢吃|别着急，慢慢吃。|No rush, enjoy your meal.
+味道怎么样|这个汤味道怎么样？|How does this soup taste?
+营业|这家店星期一不营业。|This shop is closed on Mondays.
+自助餐|酒店的早饭是自助餐。|Breakfast at the hotel is a buffet.
+套餐|我要一个儿童套餐。|I'd like a children's set meal.
+一份|我要一份炒饭。|I'd like one portion of fried rice.
+一碗|再来一碗米饭。|Another bowl of rice, please.
+打折|今天所有的菜打折。|All dishes are discounted today.
+市场|市场的蔬菜很新鲜。|The vegetables at the market are fresh.
+商场|商场里有很多人。|There are many people in the shopping centre.
+面包店|面包店很早就开门。|The bakery opens very early.
+水果店|水果店在超市旁边。|The fruit shop is next to the supermarket.
+书店|我在书店买了一本字典。|I bought a dictionary at the bookshop.
+便利店|便利店晚上也开门。|The convenience store is open at night too.
+网上购物|网上购物很方便。|Online shopping is convenient.
+卖|这里卖尿布吗？|Do you sell nappies here?
+买东西|妈妈去买东西了。|Mum has gone shopping.
+钱|我的钱不够。|I don't have enough money.
+价格|价格是多少？|What's the price?
+可以便宜一点吗|买两个，可以便宜一点吗？|If I buy two, can you make it cheaper?
+购物车|宝宝坐在购物车里。|The baby is sitting in the shopping trolley.
+购物袋|我带了购物袋。|I brought a shopping bag.
+购物单|购物单在手机里。|The shopping list is on my phone.
+收银台|收银台在那边。|The checkout is over there.
+收银员|收银员很友好。|The cashier is friendly.
+小票|请给我小票。|Please give me the receipt.
+找钱|他忘记找钱了。|He forgot to give me change.
+零钱|你有零钱吗？|Do you have small change?
+银行卡|我的银行卡丢了。|I've lost my bank card.
+手机支付|在中国大家都用手机支付。|In China everyone pays by phone.
+特价|今天牛奶特价。|Milk is on special offer today.
+免费|送货免费吗？|Is delivery free?
+质量|这双鞋的质量很好。|These shoes are good quality.
+牌子|这是什么牌子？|What brand is this?
+退货|我想退货。|I'd like to return this.
+换货|没有小票不能换货。|You can't exchange it without a receipt.
+试衣间|试衣间在哪里？|Where is the fitting room?
+包裹|门口有一个包裹。|There's a parcel at the door.
+送货|明天送货可以吗？|Can you deliver tomorrow?
+订单|我的订单还没到。|My order hasn't arrived yet.
+斤|我要两斤苹果。|I'd like a kilo of apples.
+公斤|这个西瓜有五公斤。|This watermelon weighs five kilos.
+一件|我买了一件毛衣。|I bought a sweater.
+顾客|这位顾客想退货。|This customer wants to return something.
+售货员|去问问售货员。|Go and ask the shop assistant.
+开门了|超市开门了吗？|Is the supermarket open?
+关门了|药店已经关门了。|The pharmacy is already closed.
+选|你选哪个颜色？|Which colour do you choose?
+够了|够了，谢谢。|That's enough, thank you.
+车|小心，有车！|Careful, there's a car!
+汽车|这辆汽车是新的。|This car is new.
+出租车|我们叫出租车吧。|Let's call a taxi.
+公共汽车|公共汽车来了。|The bus is coming.
+公交车|公交车上人很多。|There are many people on the bus.
+高铁|高铁又快又舒服。|The high-speed train is fast and comfortable.
+飞机|宝宝看，飞机！|Look baby, an aeroplane!
+电动车|电动车没电了。|The electric scooter is out of battery.
+摩托车|摩托车太吵了。|The motorbike is too loud.
+卡车|前面有一辆大卡车。|There's a big lorry ahead.
+船|我们坐船去岛上。|We're going to the island by boat.
+有轨电车|阿姆斯特丹有很多有轨电车。|There are many trams in Amsterdam.
+救护车|快叫救护车！|Call an ambulance, quickly!
+消防车|消防车是红色的。|Fire engines are red.
+警车|警车开得很快。|The police car is driving very fast.
+路|这条路很长。|This road is long.
+街|这条街很安静。|This street is quiet.
+高速公路|高速公路上不能停车。|You can't stop on the motorway.
+人行道|请走人行道。|Please walk on the pavement.
+斑马线|我们从斑马线过马路。|We cross the road at the zebra crossing.
+自行车道|荷兰到处都有自行车道。|There are cycle lanes everywhere in the Netherlands.
+桥|桥上可以看到船。|You can see boats from the bridge.
+隧道|火车进隧道了。|The train has gone into the tunnel.
+路口|在下一个路口左转。|Turn left at the next junction.
+红绿灯|到红绿灯右转。|Turn right at the traffic lights.
+交通|这里的交通很方便。|Transport is convenient here.
+事故|前面有事故。|There's an accident ahead.
+加油站|附近有加油站吗？|Is there a petrol station nearby?
+充电站|充电站在停车场里。|The charging station is in the car park.
+开车|喝酒以后不能开车。|You can't drive after drinking.
+走路|我走路去上班。|I walk to work.
+转弯|转弯的时候要慢。|Go slowly when you turn.
+掉头|这里不能掉头。|You can't make a U-turn here.
+超车|别在这里超车。|Don't overtake here.
+刹车|快刹车！|Brake, quickly!
+方向盘|两只手放在方向盘上。|Keep both hands on the steering wheel.
+轮胎|轮胎没气了。|The tyre is flat.
+驾照|我还没有驾照。|I don't have a driving licence yet.
+乘客|乘客都下车了。|The passengers have all got off.
+行人|小心行人。|Watch out for pedestrians.
+站台|火车在三号站台。|The train is at platform three.
+上车|快上车，外面下雨。|Get in quickly, it's raining outside.
+换车|我们要在这里换车吗？|Do we have to change here?
+坐车|宝宝喜欢坐车。|The baby likes going in the car.
+买票|在哪里买票？|Where do I buy a ticket?
+单程票|我要一张单程票。|I'd like a single ticket.
+往返票|往返票便宜一点。|A return ticket is a bit cheaper.
+交通卡|我的交通卡没钱了。|There's no money left on my travel card.
+速度|速度太快了。|The speed is too high.
+慢|开慢点。|Drive more slowly.
+注意安全|晚上骑车注意安全。|Stay safe when cycling at night.
+限速|这里限速五十。|The speed limit here is fifty.
+城市|我喜欢这个城市。|I like this city.
+村子|这个村子很小。|This village is small.
+市中心|市中心不能停车。|You can't park in the city centre.
+大学|他在大学学习。|He's studying at university.
+邮局|邮局五点关门。|The post office closes at five.
+博物馆|博物馆星期一不开门。|The museum isn't open on Mondays.
+电影院|电影院在三楼。|The cinema is on the third floor.
+剧院|今晚我们去剧院。|We're going to the theatre tonight.
+体育馆|孩子们在体育馆里运动。|The children are exercising in the sports hall.
+游泳池|游泳池的水有点冷。|The water in the swimming pool is a bit cold.
+动物园|宝宝第一次去动物园。|It's the baby's first time at the zoo.
+教堂|教堂很高。|The church is tall.
+寺庙|这个寺庙很老。|This temple is old.
+警察局|警察局怎么走？|How do I get to the police station?
+酒店|酒店在车站旁边。|The hotel is next to the station.
+办公室|我今天在办公室。|I'm in the office today.
+公司|他的公司很大。|His company is big.
+工厂|这个工厂做自行车。|This factory makes bicycles.
+理发店|爸爸去理发店了。|Dad has gone to the hairdresser's.
+广场|广场上有市场。|There's a market on the square.
+公共厕所|附近有公共厕所吗？|Is there a public toilet nearby?
+地图|看一下地图。|Have a look at the map.
+地址|请给我你的地址。|Please give me your address.
+左边|左边是厨房。|On the left is the kitchen.
+上面|书在桌子上面。|The book is on top of the table.
+下面|鞋子在床下面。|The shoes are under the bed.
+里面|里面很暖和。|It's warm inside.
+中间|宝宝坐在中间。|The baby is sitting in the middle.
+那里|那里有一只猫。|There's a cat over there.
+东|太阳从东边出来。|The sun rises in the east.
+南|往南走五分钟。|Walk south for five minutes.
+西|太阳在西边落下。|The sun sets in the west.
+北|往北走就到了。|Go north and you're there.
+右转|前面右转。|Turn right up ahead.
+入口|停车场的入口在哪里？|Where's the entrance to the car park?
+多远|从这里到车站多远？|How far is it from here to the station?
+拐角|咖啡馆在拐角。|The café is on the corner.
+楼下|婴儿车在楼下。|The pram is downstairs.
+一楼|洗手间在一楼。|The restroom is on the ground floor.
+旅行|我们一家人去旅行。|Our whole family is going travelling.
+旅游|很多人来荷兰旅游。|Many people come to the Netherlands as tourists.
+假期|假期太短了。|The holiday is too short.
+机场|我们坐火车去机场。|We're taking the train to the airport.
+机票|机票很贵。|The plane tickets are expensive.
+登机牌|请给我看登机牌。|Please show me your boarding pass.
+登机口|登机口在哪里？|Where is the boarding gate?
+签证|去中国要签证吗？|Do I need a visa for China?
+海关|过海关要多久？|How long does customs take?
+降落|飞机快降落了。|The plane is about to land.
+靠窗|我想要靠窗的座位。|I'd like a window seat.
+靠走道|带宝宝坐靠走道的座位很方便。|With a baby, an aisle seat is convenient.
+座位|这个座位有人吗？|Is this seat taken?
+出发|我们几点出发？|What time do we leave?
+到达|火车十点到达北京。|The train arrives in Beijing at ten.
+前台|请给前台打电话。|Please call reception.
+单人房|我想订一间单人房。|I'd like to book a single room.
+双人房|双人房多少钱？|How much is a double room?
+房卡|房卡在房间里。|The key card is in the room.
+入住|下午三点可以入住。|You can check in from three in the afternoon.
+退房|我们明天早上退房。|We're checking out tomorrow morning.
+导游|导游会说英语。|The guide speaks English.
+游客|夏天游客很多。|There are many tourists in summer.
+景点|这里有什么景点？|What sights are there here?
+沙滩|宝宝在沙滩上玩。|The baby is playing on the beach.
+山|荷兰没有高山。|There are no high mountains in the Netherlands.
+湖|湖里有鸭子。|There are ducks in the lake.
+岛|这个岛很漂亮。|This island is beautiful.
+爬山|我爸爸喜欢爬山。|My dad likes hiking in the mountains.
+游泳|你会游泳吗？|Can you swim?
+露营|夏天我们去露营。|We go camping in summer.
+帐篷|帐篷里很热。|It's hot in the tent.
+国家|你想去哪个国家？|Which country would you like to visit?
+中国|中国很大。|China is big.
+北京|我朋友住在北京。|My friend lives in Beijing.
+上海|上海的晚上很漂亮。|Shanghai is beautiful at night.
+外国人|这里外国人很多。|There are many foreigners here.
+荷兰语|我们在家说荷兰语。|We speak Dutch at home.
+翻译|你可以帮我翻译吗？|Can you translate for me?
+家人|我爱我的家人。|I love my family.
+爸爸|爸爸在做饭。|Dad is cooking.
+父母|我父母住得很近。|My parents live close by.
+哥哥|哥哥喜欢玩球。|My older brother likes playing with balls.
+弟弟|弟弟比我小两岁。|My younger brother is two years younger than me.
+姐姐|姐姐在画画。|My older sister is drawing.
+妹妹|妹妹还不会说话。|My younger sister can't talk yet.
+外公|外公在花园里。|Grandpa is in the garden.
+外婆|外婆做的汤最好喝。|Grandma's soup is the best.
+叔叔|叔叔，你好！|Hello, uncle!
+阿姨|谢谢阿姨。|Thank you, auntie.
+表哥|我表哥在上海工作。|My older cousin works in Shanghai.
+丈夫|我丈夫是老师。|My husband is a teacher.
+妻子|他妻子是医生。|His wife is a doctor.
+老公|老公，帮帮我！|Honey, help me! (to a husband)
+老婆|老婆，我回来了！|Honey, I'm home! (to a wife)
+男朋友|我男朋友会做饭。|My boyfriend can cook.
+男人|那个男人是谁？|Who is that man?
+女人|这个女人是我阿姨。|This woman is my aunt.
+男孩|他们有一个男孩。|They have a boy.
+女孩|那个女孩很聪明。|That girl is clever.
+小朋友|小朋友，你几岁？|How old are you, little one?
+大人|两个大人，一个孩子。|Two adults, one child.
+老人|请给老人让座。|Please give your seat to elderly people.
+大家|大家好！|Hello, everyone!
+同事|我和同事一起吃午饭。|I have lunch with my colleagues.
+同学|她是我的大学同学。|She was at university with me.
+学生|学生在看书。|The students are reading.
+护士|护士给宝宝打针。|The nurse gives the baby an injection.
+警察|有问题就找警察。|If there's a problem, find a police officer.
+她|她在喂宝宝。|She is feeding the baby.
+你们|你们要喝什么？|What would you all like to drink?
+他们|他们是我的邻居。|They are my neighbours.
+姓|你姓什么？|What's your surname?
+结婚|他们明年结婚。|They're getting married next year.
+怀孕|她怀孕六个月了。|She's six months pregnant.
+出生|宝宝四月出生。|The baby was born in April.
+年轻|你看起来很年轻。|You look young.
+老|我们的狗很老了。|Our dog is very old.
+爱|妈妈爱宝宝。|Mum loves the baby.
+身体|运动对身体好。|Exercise is good for your body.
+头|宝宝的头很圆。|The baby's head is round.
+头发|你的头发很长。|Your hair is long.
+脸|宝宝的脸红了。|The baby's face has gone red.
+耳朵|兔子的耳朵很长。|Rabbits have long ears.
+鼻子|你的鼻子在哪里？|Where is your nose?
+嘴|宝宝，张开嘴。|Open your mouth, baby.
+嘴唇|我的嘴唇很干。|My lips are dry.
+牙齿|宝宝有两颗牙齿。|The baby has two teeth.
+舌头|狗的舌头很长。|The dog's tongue is long.
+脖子|我脖子疼。|My neck hurts.
+喉咙|我的喉咙很干。|My throat is dry.
+肩膀|他坐在爸爸的肩膀上。|He's sitting on Dad's shoulders.
+手臂|我的手臂很累。|My arms are tired.
+手指|宝宝有十个手指。|The baby has ten fingers.
+指甲|宝宝的指甲太长了。|The baby's nails are too long.
+胸|宝宝的头靠在我胸前。|The baby's head rests on my chest.
+背|宝宝在我背上。|The baby is on my back.
+屁股|宝宝的屁股有点红。|The baby's bottom is a little red.
+腿|宝宝的腿胖胖的。|The baby's legs are chubby.
+膝盖|我的膝盖受伤了。|My knee is injured.
+脚|我的脚很冷。|My feet are cold.
+脚趾|宝宝在玩脚趾。|The baby is playing with his toes.
+皮肤|宝宝的皮肤很软。|The baby's skin is soft.
+骨头|狗喜欢骨头。|Dogs like bones.
+血|你的手指上有血。|There's blood on your finger.
+心脏|他的心脏很健康。|His heart is healthy.
+生病|宝宝生病了。|The baby is ill.
+咳嗽|他晚上咳嗽。|He coughs at night.
+流鼻涕|宝宝流鼻涕了。|The baby has a runny nose.
+牙疼|我牙疼，要看牙医。|I have toothache, I need to see a dentist.
+嗓子疼|嗓子疼就多喝水。|If your throat is sore, drink more water.
+疼|哪里疼？|Where does it hurt?
+痒|我的背很痒。|My back is itchy.
+受伤|没有人受伤。|Nobody was injured.
+流血|你的脚流血了。|Your foot is bleeding.
+晕|我有点晕。|I'm a bit dizzy.
+药|这个药一天吃几次？|How many times a day do I take this medicine?
+创可贴|你有创可贴吗？|Do you have a plaster?
+牙医|我下个星期去看牙医。|I'm going to the dentist next week.
+打针|宝宝打针的时候哭了。|The baby cried during the injection.
+健康|宝宝很健康。|The baby is healthy.
+救命|救命！快来人！|Help! Somebody come quickly!
+急诊|急诊在哪里？|Where is the emergency department?
+多喝水|天气热，要多喝水。|It's hot, drink plenty of water.
+口罩|感冒的时候戴口罩。|Wear a mask when you have a cold.
+运动|我每个星期运动三次。|I exercise three times a week.
+减肥|他在减肥。|He's trying to lose weight.
+高|她比我高。|She's taller than me.
+矮|这张桌子太矮了。|This table is too low.
+胖|我们的猫有点胖。|Our cat is a bit fat.
+瘦|你瘦了！|You've got thinner!
+时间|我今天没有时间。|I don't have time today.
+后天|我们后天出发。|We leave the day after tomorrow.
+前天|他是前天来的。|He came the day before yesterday.
+上午|我上午去看医生。|I'm seeing the doctor in the morning.
+中午|中午我们吃面条。|We eat noodles at noon.
+半夜|宝宝半夜醒了。|The baby woke up in the middle of the night.
+小时|宝宝睡了两个小时。|The baby slept for two hours.
+点|现在八点。|It's eight o'clock now.
+半|我六点半起床。|I get up at half past six.
+一刻|现在三点一刻。|It's a quarter past three.
+天|我们在北京住了五天。|We stayed in Beijing for five days.
+星期一|星期一我要工作。|I have to work on Monday.
+星期二|星期二我去超市。|I go to the supermarket on Tuesday.
+星期三|星期三孩子们放假。|The children are off on Wednesday.
+星期四|星期四有市场。|There's a market on Thursday.
+星期五|星期五晚上我们吃披萨。|We have pizza on Friday evening.
+星期天|星期天我们去看外婆。|We visit Grandma on Sunday.
+月|宝宝八个月了。|The baby is eight months old.
+年|一年有十二个月。|A year has twelve months.
+今年|今年冬天很冷。|This winter is cold.
+明年|明年我们去中国。|We're going to China next year.
+去年|去年我们搬家了。|We moved house last year.
+下个星期|下个星期我很忙。|I'm busy next week.
+上个星期|上个星期下雪了。|It snowed last week.
+一月|一月很冷。|January is cold.
+二月|春节有时候在二月。|Chinese New Year is sometimes in February.
+三月|三月花开了。|The flowers bloom in March.
+四月|四月有很多郁金香。|There are many tulips in April.
+五月|五月天气很好。|The weather is nice in May.
+六月|我的生日在六月。|My birthday is in June.
+七月|七月我们去海边。|We go to the seaside in July.
+八月|八月很热。|August is hot.
+九月|九月孩子们上学。|The children start school in September.
+十月|十月叶子变红了。|The leaves turn red in October.
+十一月|十一月常常下雨。|It often rains in November.
+十二月|圣诞节在十二月。|Christmas is in December.
+日历|日历在墙上。|The calendar is on the wall.
+早|你起得真早！|You're up so early!
+晚|太晚了，该睡觉了。|It's too late, time for bed.
+以后|吃饭以后刷牙。|Brush your teeth after eating.
+刚才|宝宝刚才睡着了。|The baby fell asleep just now.
+经常|我们经常去公园。|We often go to the park.
+有时候|我有时候在家工作。|I sometimes work from home.
+总是|他总是迟到。|He's always late.
+从来不|我从来不喝咖啡。|I never drink coffee.
+节日|这是中国的节日。|This is a Chinese festival.
+春节|春节我们吃饺子。|We eat dumplings at Chinese New Year.
+零|今天零度。|It's zero degrees today.
+一|一加一是二。|One plus one is two.
+二|今天二号。|Today is the second.
+四|桌子有四条腿。|The table has four legs.
+六|六个鸡蛋够吗？|Are six eggs enough?
+七|一个星期有七天。|A week has seven days.
+八|八在中国是好数字。|Eight is a lucky number in China.
+九|我九点睡觉。|I go to sleep at nine.
+十|从一数到十。|Count from one to ten.
+十一|晚上十一点了。|It's eleven at night.
+十二|十二点吃午饭。|Lunch is at twelve.
+五十|一共五十块。|Fifty yuan in total.
+一千|电视要一千块。|The television costs a thousand yuan.
+一万|一万块太贵了。|Ten thousand yuan is too expensive.
+第一|这是宝宝的第一双鞋。|These are the baby's first shoes.
+第二|第二个门是厕所。|The second door is the toilet.
+一半|宝宝喝了一半。|The baby drank half.
+一些|我买了一些水果。|I bought some fruit.
+号码|你的手机号码是多少？|What's your mobile number?
+数|我们来数星星。|Let's count the stars.
+每个|每个孩子都有玩具。|Every child has toys.
+所有|所有的窗户都关了。|All the windows are closed.
+别的|有别的颜色吗？|Do you have other colours?
+都|我们都很好。|We're all fine.
+只|我只有五块钱。|I only have five yuan.
+大约|大约要半个小时。|It takes about half an hour.
+次|我去过一次上海。|I've been to Shanghai once.
+颜色|你喜欢什么颜色？|What colour do you like?
+红色|红色的苹果很甜。|The red apple is sweet.
+绿色|叶子是绿色的。|The leaves are green.
+黄色|香蕉是黄色的。|Bananas are yellow.
+白色|墙是白色的。|The walls are white.
+黑色|我的包是黑色的。|My bag is black.
+灰色|大象是灰色的。|Elephants are grey.
+橙色|胡萝卜是橙色的。|Carrots are orange.
+紫色|她穿紫色的裙子。|She's wearing a purple skirt.
+粉色|宝宝的帽子是粉色的。|The baby's hat is pink.
+棕色|小熊是棕色的。|The little bear is brown.
+大|大象很大。|Elephants are big.
+小|宝宝的手很小。|The baby's hands are small.
+长|这条路很长，走不完。|This road is so long, it never ends.
+短|这条裤子太短了。|These trousers are too short.
+宽|这个沙发很宽。|This sofa is wide.
+窄|楼梯很窄。|The stairs are narrow.
+厚|这本书很厚。|This book is thick.
+薄|这条毯子太薄了。|This blanket is too thin.
+旧|这辆自行车很旧。|This bicycle is old.
+坏|洗衣机又坏了。|The washing machine is broken again.
+丑|这个颜色太丑了。|This colour is too ugly.
+烫|小心，水很烫。|Careful, the water is very hot.
+凉快|晚上很凉快。|It's nice and cool in the evening.
+干|衣服已经干了。|The clothes are dry already.
+空|瓶子空了。|The bottle is empty.
+亮|这个灯很亮。|This lamp is bright.
+暗|房间有点暗。|The room is a bit dark.
+重要|睡觉很重要。|Sleep is important.
+无聊|这个电影很无聊。|This film is boring.
+方便|住在这里很方便。|Living here is convenient.
+麻烦|太麻烦了，不要做了。|It's too much trouble, leave it.
+危险|别爬，很危险！|Don't climb, it's dangerous!
+奇怪|这个味道很奇怪。|This taste is strange.
+特别|今天是特别的一天。|Today is a special day.
+不同|这两个颜色不同。|These two colours are different.
+错|我写错了。|I wrote it wrong.
+圆|月亮很圆。|The moon is round.
+方|这个盘子是方的。|This plate is square.
+尖|铅笔很尖。|The pencil is sharp.
+结实|这张桌子很结实。|This table is sturdy.
+非常|我非常喜欢这个房子。|I like this house very much.
+最|我最喜欢夏天。|I like summer the most.
+写|我在学写汉字。|I'm learning to write Chinese characters.
+拿|请帮我拿一下包。|Please hold my bag for a moment.
+找到|我找到钥匙了！|I found the keys!
+起床|宝宝六点起床。|The baby gets up at six.
+回|你几点回家？|What time are you going home?
+出门|我们九点出门。|We leave the house at nine.
+问|我可以问你吗？|Can I ask you something?
+回答|请回答我的问题。|Please answer my question.
+告诉|告诉我你的名字。|Tell me your name.
+知道|你知道他在哪里吗？|Do you know where he is?
+明白|我明白了。|I understand now.
+学习|我每天学习中文。|I study Chinese every day.
+开始|我们开始吃吧。|Let's start eating.
+完成|今天的工作完成了。|Today's work is finished.
+能|你能来吗？|Can you come?
+应该|你应该早点睡。|You should go to bed earlier.
+必须|必须先洗手。|You must wash your hands first.
+希望|我希望明天不下雨。|I hope it doesn't rain tomorrow.
+跳舞|宝宝听到音乐就跳舞。|The baby dances when there's music.
+看书|睡觉以前我们看书。|We read a book before bed.
+看电视|晚上他们看电视。|They watch TV in the evening.
+画画|姐姐喜欢画画。|Big sister likes drawing.
+拉|这个门要拉。|You have to pull this door.
+推|爸爸推婴儿车。|Dad is pushing the pram.
+扔|别扔玩具！|Don't throw your toys!
+接|我五点去接孩子。|I'm picking up the children at five.
+送|朋友送我一束花。|A friend gave me a bunch of flowers.
+搬|帮我搬一下桌子。|Help me move the table.
+借|我可以借你的笔吗？|Can I borrow your pen?
+还给|我明天把书还给你。|I'll give the book back to you tomorrow.
+收拾|我们一起收拾玩具。|We tidy up the toys together.
+检查|医生检查宝宝的耳朵。|The doctor checks the baby's ears.
+试|你想试一下吗？|Do you want to try?
+聊天|我和妈妈在聊天。|I'm chatting with Mum.
+见面|我们明天见面吧。|Let's meet tomorrow.
+开心|宝宝今天很开心。|The baby is cheerful today.
+快乐|祝你每天快乐。|I wish you joy every day.
+伤心|别伤心，我在这里。|Don't be sad, I'm here.
+紧张|第一天上班我很紧张。|I was nervous on my first day at work.
+担心|妈妈很担心你。|Mum is worried about you.
+放松|泡澡让我放松。|A bath relaxes me.
+满意|顾客很满意。|The customer is satisfied.
+失望|他有点失望。|He's a bit disappointed.
+惊讶|大家都很惊讶。|Everyone was surprised.
+骄傲|我为你骄傲。|I'm proud of you.
+害羞|这个孩子很害羞。|This child is shy.
+孤单|外婆一个人很孤单。|Grandma is lonely on her own.
+感动|这个故事让我很感动。|This story moved me.
+烦|别烦我，我在工作。|Don't bother me, I'm working.
+渴|你渴不渴？|Are you thirsty?
+饱|宝宝吃饱了吗？|Is the baby full?
+幸福|我们一家人很幸福。|Our family is happy.
+感谢|感谢你的帮忙。|Thank you for your help.
+道歉|我想跟你道歉。|I want to apologise to you.
+原谅|请原谅我。|Please forgive me.
+相信|我相信你。|I believe you.
+同意|我不同意。|I don't agree.
+吵架|别吵架了。|Stop arguing.
+聪明|宝宝真聪明！|The baby is so clever!
+笨|我今天真笨，忘记带钥匙了。|Silly me, I forgot my keys today.
+勇敢|打针不哭，你真勇敢！|No tears at the injection, how brave you are!
+有礼貌|他是有礼貌的孩子。|He's a polite child.
+善良|她很善良。|She's very kind.
+懒|我们的猫很懒。|Our cat is lazy.
+努力|你学习很努力。|You study hard.
+认真|老师工作很认真。|The teacher takes her work seriously.
+有趣|这个玩具很有趣。|This toy is fun.
+微笑|宝宝对我微笑。|The baby smiles at me.
+拥抱|我想要一个拥抱。|I'd like a hug.
+想家|我有点想家。|I'm a little homesick.
+月亮|今晚的月亮很亮。|The moon is bright tonight.
+星星|天上有很多星星。|There are many stars in the sky.
+云|白色的云像羊。|The white clouds look like sheep.
+雨|雨停了。|The rain has stopped.
+雪|雪是白色的。|Snow is white.
+风|今天风很大。|It's very windy today.
+雾|早上有雾，开车小心。|It's foggy this morning, drive carefully.
+冰|路上有冰，很滑。|There's ice on the road, it's slippery.
+打雷|打雷了，狗很害怕。|It's thundering and the dog is scared.
+闪电|你看到闪电了吗？|Did you see the lightning?
+暴风雨|暴风雨快来了。|A storm is coming.
+彩虹|快看，彩虹！|Look, a rainbow!
+晴天|明天是晴天。|It'll be sunny tomorrow.
+阴天|我不喜欢阴天。|I don't like overcast days.
+天气预报|天气预报说明天下雨。|The forecast says it'll rain tomorrow.
+多少度|今天多少度？|What's the temperature today?
+秋天|秋天的叶子是红色的。|Autumn leaves are red.
+天空|天空是蓝色的。|The sky is blue.
+空气|这里的空气很新鲜。|The air is fresh here.
+海|我喜欢看海。|I like looking at the sea.
+河|河里有很多鱼。|There are many fish in the river.
+森林|我们在森林里走路。|We're walking in the forest.
+树|树上有一只鸟。|There's a bird in the tree.
+叶子|叶子掉下来了。|The leaves are falling.
+草|兔子吃草。|Rabbits eat grass.
+玫瑰|他送我红玫瑰。|He gives me red roses.
+种子|种子很小。|The seeds are small.
+石头|宝宝，别吃石头！|Baby, don't eat stones!
+土|花盆里没有土。|There's no soil in the flower pot.
+沙子|鞋子里有沙子。|There's sand in my shoes.
+种花|外婆在花园里种花。|Grandma grows flowers in the garden.
+割草|爸爸星期六割草。|Dad mows the lawn on Saturday.
+割草机|割草机很吵。|The lawnmower is noisy.
+动物|你最喜欢什么动物？|What's your favourite animal?
+狗|狗在外面叫。|The dog is barking outside.
+鸟|鸟在唱歌。|The birds are singing.
+兔子|小兔子跳得很快。|The little rabbit hops fast.
+老鼠|猫在找老鼠。|The cat is looking for a mouse.
+马|马跑得很快。|Horses run fast.
+牛|牛在吃草。|The cow is eating grass.
+猪|小猪是粉色的。|The piglet is pink.
+羊|羊的毛很软。|Sheep's wool is soft.
+鸡|我们家有三只鸡。|We have three chickens at home.
+鸭子|鸭子在水里游。|The ducks are swimming in the water.
+大象|大象的鼻子很长。|An elephant's trunk is long.
+狮子|狮子在睡觉。|The lion is sleeping.
+老虎|老虎也是猫。|A tiger is a cat too.
+猴子|猴子喜欢香蕉。|Monkeys like bananas.
+熊|熊在冬天睡觉。|Bears sleep in winter.
+熊猫|熊猫是黑色和白色的。|Pandas are black and white.
+蜜蜂|蜜蜂在花上。|The bee is on the flower.
+蚊子|房间里有蚊子！|There's a mosquito in the room!
+苍蝇|苍蝇飞走了。|The fly flew away.
+蜘蛛|我害怕蜘蛛。|I'm scared of spiders.
+蚂蚁|厨房里有蚂蚁。|There are ants in the kitchen.
+宠物|你有宠物吗？|Do you have a pet?
+电脑|我的电脑很慢。|My computer is slow.
+笔记本电脑|笔记本电脑在包里。|The laptop is in the bag.
+平板电脑|孩子在用平板电脑。|The child is using the tablet.
+电池|玩具要两节电池。|The toy needs two batteries.
+耳机|我戴耳机听音乐。|I listen to music with headphones.
+音箱|音箱的声音很好。|The speaker sounds good.
+相机|相机里有很多照片。|There are many photos on the camera.
+屏幕|手机的屏幕坏了。|The phone screen is broken.
+键盘|键盘太小了。|The keyboard is too small.
+鼠标|鼠标没有电池了。|The mouse has no battery.
+打印机|打印机没有纸了。|The printer is out of paper.
+网络|今天网络很慢。|The internet is slow today.
+上网|我在火车上上网。|I go online on the train.
+网站|这个网站打不开。|This website won't open.
+软件|这个软件是免费的。|This app is free.
+下载|我在下载一个游戏。|I'm downloading a game.
+微信|你有微信吗？|Do you have WeChat?
+邮件|我收到你的邮件了。|I received your email.
+发|我把照片发给你。|I'll send you the photo.
+视频|奶奶喜欢看宝宝的视频。|Grandma loves watching videos of the baby.
+新闻|爸爸在看新闻。|Dad is watching the news.
+游戏|我们玩什么游戏？|What game shall we play?
+电|手机还有一点电。|The phone still has a bit of charge.
+停电|昨天晚上停电了。|There was a power cut last night.
+信号|这里没有信号。|There's no signal here.
+照相|来，我们照相！|Come on, let's take a picture!
+链接|把链接发给我。|Send me the link.
+搜索|你可以在网上搜索。|You can search online.
+语音|妈妈发了一条语音。|Mum sent a voice message.
+打字|他打字很快。|He types fast.
+纸|我需要一张纸。|I need a sheet of paper.
+笔|你有笔吗？|Do you have a pen?
+铅笔|孩子用铅笔写字。|The child writes with a pencil.
+本子|我的本子在书桌上。|My notebook is on the desk.
+报纸|外公每天看报纸。|Grandpa reads the newspaper every day.
+信|我给外婆写信。|I'm writing a letter to Grandma.
+信封|照片在信封里。|The photo is in the envelope.
+邮票|信封上要贴邮票。|You need to put a stamp on the envelope.
+字典|用字典找这个字。|Look up this character in the dictionary.
+呢|我很好，你呢？|I'm fine, and you?
+或者|喝茶或者咖啡都可以。|Tea or coffee, either is fine.
+那|那是我的车。|That is my car.
+这些|这些玩具都是宝宝的。|These toys are all the baby's.
+那些|那些花很漂亮。|Those flowers are beautiful.
+哪个|你喜欢哪个？|Which one do you like?
+也|我也想去。|I want to go too.
+给你|这个给你。|This is for you.
+为了|为了健康，他每天运动。|He exercises every day for his health.
+除了|除了鱼，我什么都吃。|I eat everything except fish.
+可能|明天可能下雪。|It might snow tomorrow.
+一定|你一定要来！|You definitely have to come!
+差不多|我们差不多高。|We're about the same height.
+其实|其实我不饿。|Actually, I'm not hungry.
+东西|这是什么东西？|What is this thing?
+事情|我今天有很多事情。|I have a lot to do today.
+地方|这个地方很漂亮。|This place is beautiful.
+办法|别担心，我有办法。|Don't worry, I know a way.

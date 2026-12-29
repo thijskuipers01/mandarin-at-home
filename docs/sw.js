@@ -1,4 +1,4 @@
-const A='mandarin-94b98d92e1',FILES=['./','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const A='mandarin-d214297dcc',FILES=['./','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',(e)=>e.waitUntil(caches.open(A).then((c)=>Promise.all(FILES.map((f)=>fetch(new Request(f,{cache:'reload'})).then((r)=>{if(!r.ok)throw Error(f);return c.put(f,r);})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',(e)=>e.waitUntil(caches.keys().then((k)=>Promise.all(k.filter((x)=>x.startsWith('mandarin-')&&x!==A).map((x)=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',(e)=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;const q=e.request.mode==='navigate'?'./':e.request;e.respondWith(caches.open(A).then((c)=>c.match(q,{ignoreSearch:true})).then((r)=>r||fetch(e.request)));});

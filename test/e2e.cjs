@@ -20,5 +20,8 @@ await p.click('nav [data-tab=home]');await p.click('#mistakes');await p.click('#
 assert.match(await p.textContent('#face'),/1 word is still/);await shot('mdone');await p.click('#undo');await p.click('#got');
 await p.click('#mistakes');await p.click('#show');await p.click('#got');assert.match(await p.textContent('#face'),/list is empty/);
 await p.click('nav [data-tab=home]');assert.equal(await p.locator('#mistakes').count(),0);
+await p.click('nav [data-tab=stories]');assert.equal(await p.locator('[data-story]').count(),69);await shot('stories');await p.click('[data-story="20"]');await shot('story');
+await p.click('[data-line="1"]');await p.click('[data-set=pin]');assert.equal(await p.locator('.line rt').count(),0);await p.click('[data-set=eng]');assert.equal(await p.locator('.len').count(),0);await shot('plainstory');await p.click('[data-set=pin]');await p.click('[data-set=eng]');
+for(let i=0;i<69;i++){assert.equal(await over(),0);await p.click('#story > [data-story]')}await p.click('nav [data-tab=stories]');assert.equal(await p.locator('[data-story]').count(),69);
 await p.waitForFunction(()=>navigator.serviceWorker.controller);await c.setOffline(true);s.close();await p.reload();assert.match(await p.textContent('.sub'),/^1\d of/);
 assert.deepEqual(err,[]);console.log('all good');await b.close();process.exit(0)})().catch(e=>{console.error(e);process.exit(1)});

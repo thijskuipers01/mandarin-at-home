@@ -1,0 +1,630 @@
+@food
+#香蕉，你好！|Hello, banana!
+桌子上有一根香蕉。=There is a banana on the table.
+香蕉是黄色的。=The banana is yellow.
+你好，香蕉！=Hello, banana!
+-
+妈妈打开香蕉。=Mummy opens the banana.
+香蕉很软，也很甜。=The banana is soft and sweet.
+-
+宝宝吃一口。=Baby takes a bite.
+好吃，好吃！=Yummy, yummy!
+再见，香蕉！=Bye-bye, banana!
+#一碗粥|A bowl of porridge
+宝宝饿了。=Baby is hungry.
+妈妈做了一碗粥。=Mummy has made a bowl of porridge.
+粥有点烫。=The porridge is a bit hot.
+-
+我们吹一吹。=Let's blow on it.
+呼，呼，呼！=Whoo, whoo, whoo!
+现在不烫了。=Now it isn't hot any more.
+-
+一口，两口，三口。=One bite, two bites, three bites.
+宝宝吃饱了。=Baby is full.
+#胡萝卜在哪里？|Where is the carrot?
+胡萝卜在哪里？=Where is the carrot?
+在碗里吗？不在。=Is it in the bowl? No.
+在锅里吗？不在。=Is it in the pot? No.
+-
+啊，在这里！=Ah, here it is!
+胡萝卜在妈妈的手里。=The carrot is in Mummy's hand.
+橙色的胡萝卜，真漂亮！=An orange carrot, so pretty!
+@cook
+#咚咚咚|Chop, chop, chop
+爸爸在做饭。=Daddy is cooking.
+他在切菜。=He is cutting vegetables.
+咚，咚，咚！=Chop, chop, chop!
+-
+爸爸在炒菜。=Daddy is stir-frying.
+沙，沙，沙！=Sizzle, sizzle, sizzle!
+好香啊！=It smells so good!
+-
+饭做好了。=The food is ready.
+宝宝，我们吃饭吧！=Baby, let's eat!
+#小汤锅|The little soup pot
+小锅里有水。=There is water in the little pot.
+水热了，咕噜咕噜。=The water is hot, bubble, bubble.
+-
+放一点土豆，咕噜咕噜。=Add some potato, bubble, bubble.
+放一点胡萝卜，咕噜咕噜。=Add some carrot, bubble, bubble.
+-
+汤好了！=The soup is ready!
+妈妈喝汤，宝宝也喝汤。=Mummy has soup, and baby has soup too.
+#我们做面包|We make bread
+这是面粉，白白的。=This is flour, nice and white.
+这是水，凉凉的。=This is water, nice and cool.
+-
+妈妈揉一揉，揉一揉。=Mummy kneads and kneads.
+面团软软的。=The dough is very soft.
+-
+面包在烤箱里。=The bread is in the oven.
+面包变大了！=The bread is getting big!
+宝宝闻一闻，真香！=Baby has a sniff, it smells lovely!
+@kitchen
+#勺子唱歌|The singing spoon
+这是一个勺子。=This is a spoon.
+这是一个碗。=This is a bowl.
+叮，叮，叮！=Ding, ding, ding!
+-
+勺子在唱歌。=The spoon is singing.
+宝宝拿着勺子。=Baby holds the spoon.
+叮，叮，叮！宝宝也在唱歌。=Ding, ding, ding! Baby is singing too.
+#冰箱里有什么？|What is in the fridge?
+打开冰箱，看一看。=Open the fridge and have a look.
+里面有什么？=What is inside?
+-
+有牛奶，白色的。=There is milk, it is white.
+有西红柿，红色的。=There is a tomato, it is red.
+有黄瓜，绿色的。=There is a cucumber, it is green.
+-
+关上冰箱。=Close the fridge.
+再见，牛奶！再见，黄瓜！=Bye-bye, milk! Bye-bye, cucumber!
+#大杯子，小杯子|Big cup, little cup
+爸爸有一个大杯子。=Daddy has a big cup.
+妈妈有一个大杯子。=Mummy has a big cup.
+宝宝有一个小杯子。=Baby has a little cup.
+-
+爸爸喝茶，妈妈喝茶。=Daddy drinks tea, Mummy drinks tea.
+宝宝喝水。=Baby drinks water.
+干杯！=Cheers!
+@baby
+#躲猫猫|Peekaboo
+妈妈在哪里？=Where is Mummy?
+妈妈不见了！=Mummy is gone!
+-
+妈妈在这里！=Here is Mummy!
+宝宝笑了，哈哈哈！=Baby laughs, ha ha ha!
+-
+宝宝在哪里？=Where is baby?
+宝宝在这里！=Here is baby!
+妈妈亲亲宝宝。=Mummy kisses baby.
+#小手，小脚|Little hands, little feet
+这是宝宝的小手。=These are baby's little hands.
+小手拍一拍，啪啪啪！=Little hands clap, clap, clap!
+-
+这是宝宝的小脚。=These are baby's little feet.
+小脚踢一踢，踢踢踢！=Little feet kick, kick, kick!
+-
+小手，小脚，都是我的宝贝。=Little hands, little feet, all my treasures.
+#晚安，宝宝|Good night, baby
+天黑了，月亮出来了。=It is dark and the moon has come out.
+小鸟睡觉了。=The little bird is asleep.
+小狗睡觉了。=The little dog is asleep.
+-
+宝宝也困了。=Baby is sleepy too.
+妈妈抱着宝宝，摇一摇。=Mummy holds baby and rocks.
+-
+晚安，月亮。=Good night, moon.
+晚安，宝宝。妈妈爱你。=Good night, baby. Mummy loves you.
+@clothes
+#我的小袜子|My little socks
+宝宝有两只小袜子。=Baby has two little socks.
+一只，两只。=One, two.
+-
+穿上一只，穿上两只。=Put one on, put two on.
+宝宝的脚真暖和！=Baby's feet are so warm!
+-
+哎呀，袜子掉了！=Oops, a sock came off!
+袜子在哪里？在这里！=Where is the sock? Here it is!
+#红帽子|The red hat
+宝宝有一顶红帽子。=Baby has a red hat.
+帽子戴在头上。=The hat goes on the head.
+宝宝真好看！=Baby looks so nice!
+-
+妈妈戴帽子，爸爸戴帽子。=Mummy wears the hat, Daddy wears the hat.
+哈哈，帽子太小了！=Ha ha, the hat is too small!
+#穿衣服|Getting dressed
+早上好，宝宝！=Good morning, baby!
+我们穿衣服吧。=Let's get dressed.
+-
+小手，小手，出来了！=Little hand, little hand, out it comes!
+小头，小头，出来了！=Little head, little head, out it comes!
+-
+宝宝穿好了。=Baby is dressed.
+今天我们去哪里玩？=Where shall we go and play today?
+@decor
+#开灯，关灯|Light on, light off
+这是灯。=This is the light.
+开灯，亮了！=Light on, it's bright!
+关灯，黑了！=Light off, it's dark!
+-
+开灯，看到妈妈。=Light on, we see Mummy.
+关灯，妈妈在哪里？=Light off, where is Mummy?
+-
+开灯！妈妈在这里！=Light on! Here is Mummy!
+#我们的家|Our home
+这是我们的家。=This is our home.
+这是门，咚咚咚！=This is the door, knock, knock, knock!
+-
+这是沙发，软软的。=This is the sofa, very soft.
+这是窗户，亮亮的。=This is the window, very bright.
+-
+爸爸在家，妈妈在家，宝宝也在家。=Daddy is home, Mummy is home, and baby is home too.
+我爱我的家。=I love my home.
+#镜子里的宝宝|The baby in the mirror
+镜子里有一个宝宝。=There is a baby in the mirror.
+你好，宝宝！=Hello, baby!
+-
+宝宝笑，镜子里的宝宝也笑。=Baby smiles, and the baby in the mirror smiles too.
+宝宝挥挥手，镜子里的宝宝也挥挥手。=Baby waves, and the baby in the mirror waves too.
+-
+镜子里的宝宝是谁？=Who is the baby in the mirror?
+是你呀！=It's you!
+@bath
+#洗澡了！|Bath time!
+水来了，哗啦哗啦！=Here comes the water, splash, splash!
+水暖暖的。=The water is nice and warm.
+-
+洗洗小手，洗洗小脚。=Wash the little hands, wash the little feet.
+洗洗小肚子。=Wash the little tummy.
+-
+宝宝洗干净了。=Baby is all clean.
+毛巾抱抱宝宝，真舒服！=The towel hugs baby, how cosy!
+#小黄鸭|The little yellow duck
+小黄鸭在水里。=The little yellow duck is in the water.
+嘎，嘎，嘎！=Quack, quack, quack!
+-
+小黄鸭游到这里。=The little yellow duck swims over here.
+小黄鸭游到那里。=The little yellow duck swims over there.
+-
+小黄鸭找宝宝。=The little yellow duck looks for baby.
+嘎，嘎！找到了！=Quack, quack! Found you!
+#泡泡|Bubbles
+看，泡泡！=Look, bubbles!
+大泡泡，小泡泡。=Big bubbles, little bubbles.
+-
+泡泡在宝宝的手上。=There are bubbles on baby's hand.
+泡泡在妈妈的鼻子上！=There are bubbles on Mummy's nose!
+-
+啪！泡泡没有了。=Pop! The bubble is gone.
+再来一个！=One more!
+@talk
+#早上好！|Good morning!
+早上好，太阳！=Good morning, sun!
+早上好，小鸟！=Good morning, little bird!
+-
+早上好，爸爸！=Good morning, Daddy!
+早上好，妈妈！=Good morning, Mummy!
+-
+早上好，宝宝！=Good morning, baby!
+今天是新的一天。=Today is a new day.
+#谢谢|Thank you
+妈妈给宝宝一个球。=Mummy gives baby a ball.
+谢谢，妈妈！=Thank you, Mummy!
+-
+宝宝给妈妈一个球。=Baby gives Mummy a ball.
+谢谢，宝宝！=Thank you, baby!
+-
+给你，给我。=For you, for me.
+我们一起玩。=We play together.
+#爸爸回来了|Daddy is home
+咚咚咚！谁来了？=Knock, knock, knock! Who is there?
+门开了。=The door opens.
+-
+是爸爸！爸爸回来了！=It's Daddy! Daddy is home!
+爸爸抱起宝宝。=Daddy picks baby up.
+-
+高高的，高高的！=Up high, up high!
+宝宝笑了，爸爸也笑了。=Baby laughs, and Daddy laughs too.
+@restaurant
+#宝宝去餐馆|Baby goes to a restaurant
+今天我们去餐馆。=Today we are going to a restaurant.
+宝宝坐在高高的椅子上。=Baby sits in a high chair.
+-
+服务员来了。你好！=Here comes the waiter. Hello!
+爸爸要面条，妈妈要米饭。=Daddy orders noodles, Mummy orders rice.
+-
+宝宝要什么？=What does baby want?
+宝宝要一个小勺子！=Baby wants a little spoon!
+#长长的面条|Long, long noodles
+面条来了！=Here come the noodles!
+面条长长的，长长的。=The noodles are long, so long.
+-
+爸爸吃面条，呼噜呼噜！=Daddy eats noodles, slurp, slurp!
+妈妈吃面条，呼噜呼噜！=Mummy eats noodles, slurp, slurp!
+-
+宝宝看着，笑了。=Baby watches and laughs.
+呼噜呼噜，真有意思！=Slurp, slurp, how funny!
+#小包子|The little bun
+桌子上有一个小包子。=There is a little bun on the table.
+小包子圆圆的，白白的。=The little bun is round and white.
+-
+小包子冒热气。=The little bun is steaming.
+等一下，等一下，太烫了！=Wait, wait, it's too hot!
+-
+现在可以吃了。=Now we can eat it.
+妈妈吃一口，真好吃！=Mummy takes a bite, delicious!
+@shop
+#去超市|To the supermarket
+宝宝坐在购物车里。=Baby sits in the shopping trolley.
+车走了，咕噜咕噜！=Off goes the trolley, rumble, rumble!
+-
+红苹果，放进去。=Red apple, in it goes.
+黄香蕉，放进去。=Yellow banana, in it goes.
+绿黄瓜，放进去。=Green cucumber, in it goes.
+-
+我们买完了，回家吧！=We're done shopping, let's go home!
+#新鞋子|New shoes
+这是一双新鞋子。=This is a pair of new shoes.
+鞋子小小的，蓝蓝的。=The shoes are little and blue.
+-
+左脚穿一只。=One on the left foot.
+右脚穿一只。=One on the right foot.
+-
+宝宝看看左脚，看看右脚。=Baby looks at the left foot, then the right foot.
+真漂亮！=So pretty!
+#大盒子|The big box
+门口有一个大盒子。=There is a big box at the door.
+里面是什么？=What is inside?
+-
+妈妈打开盒子。=Mummy opens the box.
+是一只小熊！=It's a little bear!
+-
+你好，小熊！=Hello, little bear!
+小熊和宝宝是好朋友。=Little bear and baby are good friends.
+@traffic
+#嘀嘀嘀|Beep, beep, beep
+汽车来了，嘀嘀嘀！=Here comes a car, beep, beep, beep!
+公共汽车来了，叭叭叭！=Here comes a bus, honk, honk, honk!
+-
+火车来了，呜呜呜！=Here comes a train, choo, choo, choo!
+自行车来了，叮叮叮！=Here comes a bicycle, ding, ding, ding!
+-
+宝宝的小车也来了！=And here comes baby's pram!
+大家好！=Hello, everyone!
+#红灯，绿灯|Red light, green light
+红灯亮了。=The red light is on.
+停！我们等一等。=Stop! We wait.
+-
+一，二，三。=One, two, three.
+绿灯亮了。=The green light is on.
+走！我们过马路。=Go! We cross the road.
+-
+妈妈推着宝宝走。=Mummy pushes baby along.
+红灯停，绿灯走！=Red means stop, green means go!
+#坐火车|On the train
+我们坐火车。=We are on the train.
+火车跑得快，咔嚓咔嚓！=The train goes fast, clickety-clack!
+-
+看，外面有牛。哞！=Look, there are cows outside. Moo!
+看，外面有羊。咩！=Look, there are sheep outside. Baa!
+-
+到了！我们下车。=We're here! Let's get off.
+再见，火车！=Bye-bye, train!
+@town
+#公园里|In the park
+我们去公园玩。=We are going to play in the park.
+公园里有大树。=There are big trees in the park.
+-
+小鸟在树上，叽叽叽！=The little bird is in the tree, tweet, tweet, tweet!
+小狗在草地上，汪汪汪！=The little dog is on the grass, woof, woof, woof!
+-
+宝宝坐在妈妈旁边。=Baby sits next to Mummy.
+风轻轻地吹。=The wind blows gently.
+#荡秋千|On the swing
+宝宝坐秋千。=Baby is on the swing.
+妈妈轻轻推。=Mummy pushes gently.
+-
+过去了，回来了。=Away you go, back you come.
+过去了，回来了。=Away you go, back you come.
+-
+宝宝笑哈哈。=Baby laughs and laughs.
+还要玩吗？再来一次！=Want some more? One more time!
+#图书馆|The library
+图书馆很安静。嘘！=The library is quiet. Shh!
+这里有很多书。=There are many books here.
+-
+大书，小书，红书，蓝书。=Big books, little books, red books, blue books.
+妈妈拿了一本书。=Mummy takes a book.
+-
+书里有一只猫。喵！=There is a cat in the book. Meow!
+嘘！小猫，安静一点。=Shh! Be quiet, little cat.
+@travel
+#飞机飞|Fly, plane, fly
+看天上，有一架飞机！=Look up in the sky, there is an aeroplane!
+飞机飞得很高。=The plane flies very high.
+-
+爸爸抱着宝宝。=Daddy is holding baby.
+宝宝也飞，呜呜！=Baby flies too, whoosh!
+-
+飞机下来了。=The plane is coming down.
+宝宝也下来了。=Baby comes down too.
+#大海|The big sea
+这是大海，蓝蓝的。=This is the big sea, so blue.
+海水来了，哗，哗！=Here come the waves, swoosh, swoosh!
+-
+宝宝的脚碰到水。=Baby's feet touch the water.
+哎呀，凉凉的！=Oh, it's cool!
+-
+海水走了，海水又来了。=The waves go out, the waves come back.
+再见，大海！明天见！=Bye-bye, big sea! See you tomorrow!
+#宝宝的小箱子|Baby's little suitcase
+我们要去旅行。=We are going on a trip.
+宝宝有一个小箱子。=Baby has a little suitcase.
+-
+小衣服，放进去。=Little clothes, in they go.
+小帽子，放进去。=Little hat, in it goes.
+小熊，也放进去！=Little bear, in you go too!
+-
+箱子满了，我们走吧！=The suitcase is full, let's go!
+@family
+#谁爱宝宝？|Who loves baby?
+谁爱宝宝？=Who loves baby?
+妈妈爱宝宝。=Mummy loves baby.
+爸爸爱宝宝。=Daddy loves baby.
+-
+爷爷爱宝宝，奶奶爱宝宝。=Grandpa loves baby, Grandma loves baby.
+-
+大家都爱宝宝！=Everyone loves baby!
+宝宝也爱大家。=And baby loves everyone.
+#外婆来了|Grandma is coming
+叮咚！外婆来了。=Ding-dong! Grandma is here.
+外婆抱抱宝宝。=Grandma hugs baby.
+-
+外婆唱歌，啦啦啦！=Grandma sings, la la la!
+宝宝听着，笑了。=Baby listens and smiles.
+-
+外婆要回家了。=Grandma is going home now.
+外婆，再见！下次再来！=Bye-bye, Grandma! Come again!
+#一家人|One family
+大手是爸爸的手。=The big hand is Daddy's hand.
+软软的手是妈妈的手。=The soft hand is Mummy's hand.
+小小的手是宝宝的手。=The tiny hand is baby's hand.
+-
+大手拉小手。=Big hand holds little hand.
+我们是一家人。=We are one family.
+@body
+#鼻子在哪里？|Where is your nose?
+鼻子在哪里？鼻子在这里！=Where is your nose? Here is your nose!
+耳朵在哪里？耳朵在这里！=Where are your ears? Here are your ears!
+-
+嘴巴在哪里？嘴巴在这里！=Where is your mouth? Here is your mouth!
+肚子在哪里？肚子在这里！=Where is your tummy? Here is your tummy!
+-
+妈妈亲亲小肚子。=Mummy kisses your little tummy.
+哈哈，好痒！=Ha ha, that tickles!
+#十个小手指|Ten little fingers
+宝宝有十个小手指。=Baby has ten little fingers.
+一，二，三，四，五。=One, two, three, four, five.
+六，七，八，九，十！=Six, seven, eight, nine, ten!
+-
+小手指动一动。=Little fingers wiggle.
+小手指说：你好！=The little fingers say: hello!
+-
+妈妈亲一个，再亲一个。=Mummy kisses one, then another.
+十个都亲了！=All ten have been kissed!
+#小熊生病了|Little bear is ill
+小熊生病了，阿嚏！=Little bear is ill, achoo!
+宝宝看着小熊。=Baby looks at little bear.
+-
+小熊要休息。=Little bear needs to rest.
+小熊要喝水。=Little bear needs to drink water.
+-
+宝宝抱抱小熊。=Baby hugs little bear.
+小熊好了！谢谢宝宝！=Little bear is better! Thank you, baby!
+@time
+#太阳和月亮|The sun and the moon
+早上，太阳出来了。=In the morning the sun comes out.
+太阳说：起床了，宝宝！=The sun says: time to get up, baby!
+-
+晚上，月亮出来了。=In the evening the moon comes out.
+月亮说：睡觉了，宝宝！=The moon says: time to sleep, baby!
+-
+早安，太阳。晚安，月亮。=Good morning, sun. Good night, moon.
+#小时钟|The little clock
+墙上有一个小时钟。=There is a little clock on the wall.
+嘀嗒，嘀嗒！=Tick-tock, tick-tock!
+-
+嘀嗒，嘀嗒，吃饭了！=Tick-tock, tick-tock, time to eat!
+嘀嗒，嘀嗒，洗澡了！=Tick-tock, tick-tock, bath time!
+-
+嘀嗒，嘀嗒，睡觉了！=Tick-tock, tick-tock, time to sleep!
+晚安，小时钟。=Good night, little clock.
+#宝宝的一天|Baby's day
+早上，宝宝喝奶。=In the morning baby drinks milk.
+中午，宝宝睡觉。=At noon baby sleeps.
+-
+下午，宝宝出去玩。=In the afternoon baby goes out to play.
+晚上，宝宝洗澡。=In the evening baby has a bath.
+-
+今天真开心！=Today was such fun!
+明天再玩！=More play tomorrow!
+@numbers
+#一只小鸭子|One little duck
+一只小鸭子，嘎！=One little duck, quack!
+两只小鸭子，嘎嘎！=Two little ducks, quack, quack!
+三只小鸭子，嘎嘎嘎！=Three little ducks, quack, quack, quack!
+-
+鸭子妈妈来了。=Mummy duck comes along.
+一，二，三，都在这里！=One, two, three, all here!
+#三个苹果|Three apples
+桌子上有三个苹果。=There are three apples on the table.
+一个红苹果，给爸爸。=One red apple, for Daddy.
+-
+一个绿苹果，给妈妈。=One green apple, for Mummy.
+还有一个小苹果。=There is one little apple left.
+-
+小苹果给谁？=Who is the little apple for?
+给小熊！=For little bear!
+#数星星|Counting stars
+天上有星星。=There are stars in the sky.
+我们来数一数。=Let's count them.
+-
+一颗，两颗，三颗。=One, two, three.
+四颗，五颗，很多很多颗！=Four, five, so many, many stars!
+-
+宝宝困了。=Baby is sleepy.
+星星也困了。晚安！=The stars are sleepy too. Good night!
+@describe
+#大和小|Big and little
+大象很大。=The elephant is big.
+老鼠很小。=The mouse is little.
+-
+爸爸的鞋子很大。=Daddy's shoe is big.
+宝宝的鞋子很小。=Baby's shoe is little.
+-
+大大的抱抱，给小小的宝宝！=A big, big hug for a little, little baby!
+#红球，蓝球|Red ball, blue ball
+这是红球，滚过来了！=This is the red ball, here it rolls!
+这是蓝球，滚过来了！=This is the blue ball, here it rolls!
+-
+红球去找妈妈。=The red ball goes to Mummy.
+蓝球去找宝宝。=The blue ball goes to baby.
+-
+红球，蓝球，我们一起玩！=Red ball, blue ball, let's play together!
+#软软的小猫|The soft little cat
+小猫的毛很软。=The little cat's fur is soft.
+宝宝轻轻摸一摸。=Baby strokes it gently.
+-
+小猫的鼻子湿湿的。=The little cat's nose is wet.
+小猫的肚子暖暖的。=The little cat's tummy is warm.
+-
+小猫说：喵！我很舒服。=The little cat says: meow! This is nice.
+@verbs
+#爬呀爬|Crawl, crawl, crawl
+宝宝在地上爬。=Baby is crawling on the floor.
+爬呀爬，爬到球旁边。=Crawl, crawl, all the way to the ball.
+-
+爬呀爬，爬到小熊旁边。=Crawl, crawl, all the way to little bear.
+-
+爬呀爬，爬到妈妈这里！=Crawl, crawl, all the way to Mummy!
+妈妈抱住你了！=Mummy has got you!
+#来，跳舞！|Come and dance!
+音乐来了，啦啦啦！=Here comes the music, la la la!
+爸爸跳舞，摇一摇。=Daddy dances, sway, sway.
+妈妈跳舞，转一转。=Mummy dances, round and round.
+-
+宝宝也跳舞，拍拍手！=Baby dances too, clap, clap!
+音乐停了。=The music stops.
+-
+再来一次吗？好！=Once more? Yes!
+#小球去哪儿了？|Where did the little ball go?
+宝宝推小球。=Baby pushes the little ball.
+小球滚走了。=The little ball rolls away.
+-
+小球在椅子下面吗？没有。=Is it under the chair? No.
+小球在桌子下面吗？没有。=Is it under the table? No.
+-
+小球在门后面！找到了！=It's behind the door! Found it!
+@feelings
+#宝宝笑了|Baby is smiling
+宝宝哭了，呜呜呜。=Baby is crying, boo hoo hoo.
+宝宝怎么了？=What's wrong, baby?
+-
+宝宝饿了吗？不是。=Is baby hungry? No.
+宝宝困了吗？不是。=Is baby sleepy? No.
+-
+宝宝要妈妈抱抱。=Baby wants a cuddle from Mummy.
+妈妈抱抱，宝宝笑了！=Mummy cuddles, and baby smiles!
+#小兔子不怕|Little rabbit isn't scared
+外面打雷，轰隆隆！=There is thunder outside, rumble, rumble!
+小兔子有点害怕。=Little rabbit is a bit scared.
+-
+兔子妈妈来了。=Mummy rabbit comes.
+别怕，妈妈在这里。=Don't be scared, Mummy is here.
+-
+小兔子不怕了。=Little rabbit isn't scared any more.
+雨停了，太阳出来了。=The rain has stopped and the sun is out.
+#高兴的小狗|The happy little dog
+小狗很高兴，汪汪！=The little dog is happy, woof, woof!
+它的尾巴摇啊摇。=Its tail goes wag, wag, wag.
+-
+宝宝很高兴，哈哈！=Baby is happy, ha ha!
+宝宝的小脚踢啊踢。=Baby's little feet go kick, kick, kick.
+-
+你高兴，我也高兴！=You are happy, and I am happy too!
+@weather
+#下雨了|It's raining
+下雨了，滴答滴答！=It's raining, drip, drop!
+雨打在窗户上。=The rain falls on the window.
+-
+小花喝水，小草喝水。=The little flower drinks, the little grass drinks.
+小鸭子最|高兴！=The little duck is the happiest of all!
+-
+雨停了。=The rain has stopped.
+看，彩虹！=Look, a rainbow!
+#农场的早上|Morning on the farm
+早上好，小牛！哞！=Good morning, little cow! Moo!
+早上好，小羊！咩！=Good morning, little sheep! Baa!
+-
+早上好，小鸡！叽叽！=Good morning, little chick! Cheep, cheep!
+早上好，小鸭子！嘎嘎！=Good morning, little duck! Quack, quack!
+-
+早上好，宝宝！=Good morning, baby!
+宝宝说什么？=What does baby say?
+#小雪花|The little snowflake
+下雪了，外面白白的。=It's snowing, it's all white outside.
+小雪花飞呀飞。=The little snowflake flies and flies.
+-
+小雪花落在帽子上。=The little snowflake lands on the hat.
+小雪花落在鼻子上。=The little snowflake lands on the nose.
+-
+哎呀，小雪花不见了！=Oh, the little snowflake is gone!
+@tech
+#喂，奶奶！|Hello, Grandma!
+电话响了，铃铃铃！=The phone is ringing, ring, ring, ring!
+喂，是谁呀？=Hello, who is it?
+-
+是奶奶！奶奶，你好！=It's Grandma! Hello, Grandma!
+奶奶说：宝宝，我想你。=Grandma says: baby, I miss you.
+-
+宝宝挥挥手。=Baby waves.
+奶奶，再见！=Bye-bye, Grandma!
+#听音乐|Listening to music
+我们听音乐吧。=Let's listen to some music.
+大鼓响了，咚咚咚！=The big drum plays, boom, boom, boom!
+-
+小铃响了，叮叮叮！=The little bell plays, ting, ting, ting!
+宝宝拍拍手，啪啪啪！=Baby claps, clap, clap, clap!
+-
+嘘，音乐轻轻的。=Shh, the music is soft now.
+宝宝慢慢睡着了。=Baby slowly falls asleep.
+#看照片|Looking at photos
+我们一起看照片。=We look at photos together.
+这是爸爸，这是妈妈。=This is Daddy, this is Mummy.
+-
+这是谁？小小的，红红的。=Who is this? So little, so red.
+这是刚出生的宝宝！=This is baby, just born!
+-
+看，宝宝长大了！=Look, how baby has grown!
+@small
+#这个和那个|This one and that one
+这个是球，那个是书。=This is a ball, that is a book.
+你要这个还是那个？=Do you want this one or that one?
+-
+宝宝看看这个，宝宝看看那个。=Baby looks at this one, baby looks at that one.
+-
+宝宝两个都要！=Baby wants them both!
+#有没有？|Is there one or not?
+这只手里有球吗？没有。=Is there a ball in this hand? No.
+那只手里有球吗？没有。=Is there a ball in that hand? No.
+-
+球在哪里？=Where is the ball?
+球在宝宝的帽子里！=The ball is in baby's hat!
+#你和我|You and me
+你有小鼻子，我也有鼻子。=You have a little nose, and I have a nose too.
+你有小手，我也有手。=You have little hands, and I have hands too.
+-
+鼻子碰鼻子，手碰手。=Nose to nose, hand to hand.
+-
+你和我，我们在一起。=You and me, we are together.

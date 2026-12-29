@@ -40,10 +40,12 @@ def seg(s):
     return o
 def sandhi(h,p):
     p=list(p)
+    for i in range(1,len(h)-1):  # 看一看: the 一 is light
+        if h[i]=='一' and h[i-1]==h[i+1]: p[i]='yi'
     for i,c in enumerate(h[:-1]):
         t=tone(p[i+1])
         if c=='不' and p[i]=='bù' and t==4: p[i]='bú'
-        if c=='一' and p[i]=='yī' and h[i+1] not in '月楼二三百千万' and not(i and h[i-1] in '第十期'): p[i]='yí' if t==4 or h[i+1]=='个' else 'yì'
+        if c=='一' and p[i]=='yī' and h[i+1] not in '月楼二三百千万数加是' and not(i and h[i-1] in '第十期'): p[i]='yí' if t==4 or h[i+1]=='个' else 'yì'
         if c=='一' and p[i]=='yī' and h[i+1] in '百千': p[i]='yì'
         if c=='一' and p[i]=='yī' and h[i+1]=='万': p[i]='yí'
     return p
@@ -77,13 +79,31 @@ for h in new:
     words[h]['p']=' '.join(p)
     q=lazy_pinyin(han(h),style=Style.TONE)
     if h in OV or any(a!=b for a,b in zip(PY[h],q)): warn.append(('CMP',h,words[h]['p'],' '.join(q)))
+def pin(s,w=None):
+    """pinyin for a whole sentence, and its words; w (the word it belongs to) keeps its own reading"""
+    p=[];t=set()
+    if w: s=s.replace(w,'|'+w+'|')
+    for clause in re.split(r'[^\u4e00-\u9fff|]+',s):  # tones only change inside a clause
+        q=[]
+        for part in clause.split('|'):  # a | in the source files forces a word boundary
+            if part: q+=PY[w] if part==w else seg(part);t|=set(TOK)
+        p+=sandhi(clause.replace('|',''),q)
+    assert len(p)==len(han(s)),s
+    return ' '.join(p),t
+for l in open(R+'/src/word_sentences.txt'):
+    w,*s,e=l.rstrip('\n').split('|');s='|'.join(s);S.append((s.replace('|',''),pin(s,w)[0],e,w,set()))
+stories=[];k=None
+for l in open(R+'/src/stories.txt'):
+    l=l.rstrip('\n')
+    if not l: continue
+    if l[0]=='@': k=l[1:]
+    elif l[0]=='#': h,e=l[1:].split('|');stories.append(dict(d=k,h=h,p=pin(h)[0],e=e,t=[[]]))
+    elif l=='-': stories[-1]['t'].append([])
+    else: h,e=l.split('=');stories[-1]['t'][-1].append([h.replace('|',''),pin(h)[0],e])
 for l in open(R+'/src/sentences.txt'):
     if '=' not in l: continue
-    s,e=l.strip().split('=',1);p=[];t=set()
-    for part in re.split(r'[^\u4e00-\u9fff]+',s):  # a | in sentences.txt forces a word boundary
-        if part: p+=seg(part);t|=set(TOK)
-    s=s.replace('|','');h=han(s);p=sandhi(h,p);assert len(p)==len(h),s
-    S.append((s,' '.join(p),e,None,t))
+    s,e=l.strip().split('=',1);p,t=pin(s);s=s.replace('|','')
+    S.append((s,p,e,None,t))
 sent=[dict(h=a,p=b,e=c) for a,b,c,*_ in S]
 used=0
 for h,w in words.items():
@@ -93,10 +113,11 @@ for h,w in words.items():
         c=[i for i,s in enumerate(S) if (h in s[4] or len(h)>1 and h in s[0]) and han(s[0])!=h]
         if c: w['s']=min(c,key=lambda i:(S[i][3] is not None,len(S[i][0])))
     used+='s' in w
-json.dump(dict(decks=decks,words=list(words.values()),sentences=sent),open(R+'/src/words.json','w'),ensure_ascii=False,separators=(',',':'))
-print(len(words),'words',len(decks),'topics',used,'with sentence')
+json.dump(dict(decks=decks,words=list(words.values()),sentences=sent,stories=stories),open(R+'/src/words.json','w'),ensure_ascii=False,separators=(',',':'))
+print(len(words),'words',len(decks),'topics',used,'with sentence',len(stories),'stories')
 if '-v' in sys.argv:
     for w in warn: print(*w)
-if '-s' in sys.argv:
-    for a,b,_,o,_t in S:
-        if not o: print(a,b)
+if '-s' in sys.argv:  # every syllable where a second dictionary disagrees
+    for a,b in [(x[0],x[1]) for x in S]+[(l[0],l[1]) for t in stories for q in t['t'] for l in q]+[(t['h'],t['p']) for t in stories]:
+        h=han(a);q=sandhi(h,lazy_pinyin(h,style=Style.TONE));d=[c+x+'/'+y for c,x,y in zip(h,b.split(),q) if x!=y]
+        if d: print(a,*d)
